@@ -1,0 +1,16 @@
+Cette page est le point de rencontre des idées pour l'amélioration des interfaces Metawal.
+N'hésitez pas à faire part de vos idées et suggestions d'amélioration
+
+# Page d'accueil de la recherche
+http://metawal3.test.wallonie.be
+Elle comprend actuellement 3 zones : recherche, dernières publications et liens rapides.
+## Critiques et questions sur la version actuelle de cette page
+* Ne faut-il pas mettre plus en évidence la recherche comme c'est le cas dans la version 2 de Metawal (au centre de la page) ?
+* Quel est l'apport des "liens rapides" ?
+* Les liens rapides sont en fait les thèmes du géoportail et correspondent à une des facettes développées sur la page de recherche
+* Si remonter les dernières publications est intéressant, d'autres remontées le sont tout autant : fiches les plus consultées, fiches les mieux notées, dernières mises à jour des données, etc
+
+## Propositions et idées pour une version plus ergonomique 
+* Mettre le bloc de recherche au centre de la page
+* Les critères des recherche devraient être plus structurés et coller aux [5Ws](http://en.wikipedia.org/wiki/Five_Ws) : Quoi ? Qui ? Où ? Quand ? Voir par exemple le site http://www.geocatalogue.fr
+* Résultats des recherches rapides à droite (dernières publications)
