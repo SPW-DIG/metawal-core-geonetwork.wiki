@@ -14,4 +14,6 @@ Elle comprend actuellement 3 zones : recherche, dernières publications et liens
 * Mettre le bloc de recherche au centre de la page
 * Les critères des recherche devraient être plus structurés et coller aux [5Ws](http://en.wikipedia.org/wiki/Five_Ws) : Quoi ? Qui ? Où ? Quand ? Voir par exemple le site http://www.geocatalogue.fr
 * Résultats des recherches rapides à droite (dernières publications)
-* https://github.com/spacebelGIS/metawal-core-geonetwork/issues/102
+* Fiche / Consultation
+ * https://github.com/spacebelGIS/metawal-core-geonetwork/issues/102
+ * https://github.com/spacebelGIS/metawal-core-geonetwork/issues/76
