@@ -9,6 +9,8 @@ Elle comprend actuellement 3 zones : recherche, dernières publications et liens
 * Quel est l'apport des "liens rapides" ?
 * Les liens rapides sont en fait les thèmes du géoportail et correspondent à une des facettes développées sur la page de recherche
 * Si remonter les dernières publications est intéressant, d'autres remontées le sont tout autant : fiches les plus consultées, fiches les mieux notées, dernières mises à jour des données, etc
+* Le peu de place alloué au titre dans la vue vignette (ou les titres trop longs ?) + la place que prend le menu - Actions - placé juste à côté du titre https://github.com/spacebelGIS/metawal-core-geonetwork/issues/8
+
 
 ## Propositions et idées pour une version plus ergonomique 
 * Mettre le bloc de recherche au centre de la page
