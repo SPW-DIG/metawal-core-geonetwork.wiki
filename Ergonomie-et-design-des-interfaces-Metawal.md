@@ -25,6 +25,8 @@ Elle comprend actuellement 3 zones : recherche, dernières publications et liens
  * https://github.com/spacebelGIS/metawal-core-geonetwork/issues/74
 * réseaux sociaux
  * https://github.com/spacebelGIS/metawal-core-geonetwork/issues/31
+* Dénomination des facettes : plus de clarté
+ * https://github.com/spacebelGIS/metawal-core-geonetwork/issues/78
 
 # Page "fiche" en consultation
 ## Critiques et questions sur la version actuelle de cette page
