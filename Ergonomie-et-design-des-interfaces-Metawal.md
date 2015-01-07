@@ -33,6 +33,7 @@ Elle comprend actuellement 3 zones : recherche, dernières publications et liens
 ## Critiques et questions sur la version actuelle de cette page
 * https://github.com/spacebelGIS/metawal-core-geonetwork/issues/107
 * cliquer sur les liens de la fenêtre modale (pdf, doc) affichent le document. impossible de revenir en arrière --> ouvrir les docs dans un nouvel onglet.
+* Séparer les mots-clés par une virgule n'est pas suffisant pour les différencier efficacement --> les placer en colonne avec des tirets ? (plusieurs colonnes ?)
 
 ## Propositions et idées pour une version plus ergonomique
 *
