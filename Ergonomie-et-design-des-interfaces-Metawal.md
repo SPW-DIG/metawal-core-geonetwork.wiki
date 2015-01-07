@@ -27,10 +27,12 @@ Elle comprend actuellement 3 zones : recherche, dernières publications et liens
  * https://github.com/spacebelGIS/metawal-core-geonetwork/issues/31
 * Dénomination des facettes : plus de clarté
  * https://github.com/spacebelGIS/metawal-core-geonetwork/issues/78
+* Recherche INSPIRE : lier le choix des annexes avec le choix des thèmes. Si on choisit l'annexe, seuls les thèmes de l'annexe 1 s'affichent dans la boite des thèmes
 
 # Page "fiche" en consultation
 ## Critiques et questions sur la version actuelle de cette page
 * https://github.com/spacebelGIS/metawal-core-geonetwork/issues/107
+* cliquer sur les liens de la fenêtre modale (pdf, doc) affichent le document. impossible de revenir en arrière --> ouvrir les docs dans un nouvel onglet.
 
 ## Propositions et idées pour une version plus ergonomique
 *
