@@ -24,7 +24,9 @@
 * Où placer les infos liées à la distribution ? a l'intérieur ou à l'extérieur d'un élément "distributeur" ? un mix des deux
 * Formaliser les clauses prédéfinies pour les conditions d'accès et d'utilisation
 * Renseigner un service WMS dans la distribution : racine du service ou requête GetCapabilities ?
+* Faut-il systématiquement renseigner WalOnMap quand la donnée ou le service est disponible par ce canal ?
 
 # Autres questions
 * Open data
 * Définition claire des rôles des parties prenantes : gestionnaire en particulier
+* Conditions d'accès et d'utilisation de la MD + autorisation d'édition par le gestionnaire du catalogue
