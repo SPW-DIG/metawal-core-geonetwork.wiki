@@ -1,0 +1,30 @@
+# Quels profils sont à prévoir ?
+* Données géographiques + INSPIRE (?)
+* Services géographiques + INSPIRE (?)
+* Carte dynamique / application géographique
+* Carte statique (pdf, image, papier...)
+
+# Besoins et questions du géoportail
+* Voir projet de refonte graphique
+
+# Besoins et questions INSPIRE
+* Identification d'une fiche in scope
+* Utilisation des mots-clés INSPIRE pour des ressources hors scope
+* Métadonnées pour l'interopérabilité
+
+# Besoins et questions DGO3
+* Feature dataset et feature class : comment implémenter les relations, comment récupérer/transmetter l'info
+* Besoins liés au tableau de bord
+* Besoins liés à l'inventaire des bases de données
+
+# Questions liées aux services
+* Documenter un service qui propose plusieurs protocoles (REST, WMS, Inspire-view...)
+
+# Questions liées aux conditions d'accès et d'utilisation et à la distribution
+* Où placer les infos liées à la distribution ? a l'intérieur ou à l'extérieur d'un élément "distributeur" ? un mix des deux
+* Formaliser les clauses prédéfinies pour les conditions d'accès et d'utilisation
+* Renseigner un service WMS dans la distribution : racine du service ou requête GetCapabilities ?
+
+# Autres questions
+* Open data
+* Définition claire des rôles des parties prenantes : gestionnaire en particulier
