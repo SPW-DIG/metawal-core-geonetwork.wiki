@@ -31,3 +31,4 @@
 * Définition claire des rôles des parties prenantes : gestionnaire en particulier
 * Dénomination des contacts : acronymes, niveau de détail hiérarchique, etc.
 * Conditions d'accès et d'utilisation de la MD + autorisation d'édition par le gestionnaire du catalogue
+* Identification des ressources : structuration, lien avec un emplacement physique, etc
