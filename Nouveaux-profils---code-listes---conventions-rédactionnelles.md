@@ -37,3 +37,4 @@
 * Dénomination des contacts : acronymes, niveau de détail hiérarchique, etc.
 * Conditions d'accès et d'utilisation de la MD + autorisation d'édition par le gestionnaire du catalogue
 * Identification des ressources : structuration, lien avec un emplacement physique, etc
+* Vignettes : Autoriser uniquement le format carré ? Autoriser 2 formats différents (applications) ?
