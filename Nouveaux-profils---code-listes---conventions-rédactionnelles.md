@@ -3,6 +3,9 @@
 * Services géographiques + INSPIRE (?)
 * Carte dynamique / application géographique
 * Carte statique (pdf, image, papier...)
+* Données localisées
+* Données non-géographiques
+* Map contexts (mxd)
 
 # Besoins et questions du géoportail
 * Voir projet de refonte graphique
@@ -16,6 +19,7 @@
 * Feature dataset et feature class : comment implémenter les relations, comment récupérer/transmetter l'info
 * Besoins liés au tableau de bord
 * Besoins liés à l'inventaire des bases de données
+* Documenter le modèle de données
 
 # Questions liées aux services
 * Documenter un service qui propose plusieurs protocoles (REST, WMS, Inspire-view...)
