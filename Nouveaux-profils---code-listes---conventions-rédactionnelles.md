@@ -25,6 +25,7 @@
 * Formaliser les clauses prédéfinies pour les conditions d'accès et d'utilisation
 * Renseigner un service WMS dans la distribution : racine du service ou requête GetCapabilities ?
 * Faut-il systématiquement renseigner WalOnMap quand la donnée ou le service est disponible par ce canal ?
+* Comment renseigner la distribution d'une donnée qui n'est disponible que sous forme de service ou à travers une application ?
 
 # Autres questions
 * Open data
