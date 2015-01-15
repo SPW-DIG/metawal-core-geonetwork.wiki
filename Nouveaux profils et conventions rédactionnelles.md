@@ -16,7 +16,7 @@
 * Métadonnées pour l'interopérabilité
 
 # Besoins et questions DGO3
-* Feature dataset et feature class : comment implémenter les relations, comment récupérer/transmetter l'info
+* Feature dataset et feature class : comment implémenter les relations (agrégation ? quel type d'initiative utiliser ?), comment récupérer/transmettre et mettre à jour l'info entre les fiches
 * Besoins liés au tableau de bord
 * Besoins liés à l'inventaire des bases de données
 * Documenter le modèle de données
