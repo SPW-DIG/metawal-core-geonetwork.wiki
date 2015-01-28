@@ -1,7 +1,7 @@
 # Quels profils sont à prévoir ? (ne pas oublier de prévoir les hyerachylevel(name) correpondants)
 * Données géographiques + INSPIRE (?)
-* Services géographiques + INSPIRE (?) (Faut-il spécifier les services ?)
-* Carte dynamique / application géographique
+* Services géographiques + INSPIRE (?) (Faut-il spécifier le type de services ? view, download... Faut-il spécifier l'accès ? internet, intranet, sécurisé...)
+* Carte dynamique / application géographique (Faut-il spécifier l'accès ? internet, intranet, sécurisé...)
 * Carte statique (pdf, image, papier...)
 * Données localisées
 * Données non-géographiques
