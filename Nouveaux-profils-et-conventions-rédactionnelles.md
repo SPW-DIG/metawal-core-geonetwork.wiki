@@ -23,6 +23,7 @@
 
 # Questions liées aux services
 * Documenter un service qui propose plusieurs protocoles (REST, WMS, Inspire-view...)
+* Nommer un service : commencer par "service" ou par le nom de la donnée ?
 
 # Questions liées aux conditions d'accès et d'utilisation et à la distribution
 * Où placer les infos liées à la distribution ? a l'intérieur ou à l'extérieur d'un élément "distributeur" ? un mix des deux
