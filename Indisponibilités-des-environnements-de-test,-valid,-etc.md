@@ -1,3 +1,4 @@
 |Rapporteur|Environnement|Navigateur|Date et heure|Problème|Remarque|
 |----------|-------------|----------|-------------|--------|--------|
 |Vincent|metawal3.test|FF 31.8|2015/08/20 11:43|Les pages des fiches ne s'affichent pas. Pas possible de cliquer sur les différents boutons| - |
+|Vincent|metawal3.test|FF 31.8|2015/08/26 15:35|Pas de réponse du site (page blanche)| - |
