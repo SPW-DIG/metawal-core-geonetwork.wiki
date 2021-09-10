@@ -4,9 +4,10 @@ Vous retrouvez ici les différentes rubriques liées au projet.
 # Metawal et le Géoportail
 ## Situation actuelle (septembre 2021)
 ### Catalogue du GP : Moissonnage et mapping ISO 19139
-Le géoportail requête toutes les 24h ou à la demande le catalogue Metawal via le point d’accès CSW public. Il parse ensuite les informations contenues dans les fiches de métadonnées et les stocke dans une base interne. Le parsing se fait sur base d’un mapping qui a été défini en 2013 pour des fiches en ISO 19139.
+Le géoportail requête toutes les 24h ou à la demande le catalogue Metawal via le point d’accès CSW public. Il parse ensuite les informations contenues dans les fiches de métadonnées et les stocke dans une base interne. Le parsing se fait sur base d’un mapping qui a été défini en 2013 pour des fiches en ISO 19139. Comme Metawal est passé en ISO 19115-3 depuis sa version 3.6, les fiches XML 19115-3 subissent une transformation vers le 19139. Cette transformation a été adaptée par rapport à la version classique pour tenir compte des attentes spécifiques du géoportail.
 * Catalogues du géoportail : http://geoportail.wallonie.be/catalogue-donnees-et-services
 * Point d'accès CSW public : http://metawal.wallonie.be/geonetwork/srv/fre/csw?SERVICE=CSW&VERSION=2.0.2&REQUEST=GetCapabilities
+* Transformation ISO 19115-3 vers ISO 19139 (adaptée pour le GP) : **TODO** : Ajouter le lien vers le fichier de transformation spécifique.
 * Mapping ISO 19139 - GP tel que défini en 2015 : https://walloniegov.sharepoint.com/:x:/s/Metawal-Goportail/EYHmkcr8FD9FvA5uDwQgM3UBXsTsUxoEfcheAypBT3bYhg?e=SdrwAV
 * Test du mapping lors du passage de MW en version 4 (effectué en 2019) : https://docs.google.com/document/d/1abY2vrIaMfMTKXiT-H4VSiD4n0LMZeTrNv4qfwFvxTI/edit?usp=sharing
 * Mapping ISO 19139 - GP version implémentée (juillet 2021) : https://walloniegov.sharepoint.com/:x:/s/Metawal-Goportail/EU2bwjDH1oNHve6GT-bb5QwB8iMGZ_Jmyl6547omHfWQyA?e=Y26paN
@@ -14,6 +15,7 @@ Le géoportail requête toutes les 24h ou à la demande le catalogue Metawal via
 
 ### Mini-Catalogue WalOnMap
 Ce mini catalogue est géré par l'équipe Jahia, conjointement au catalogue classique du GP.
+
 **TODO** : Quelles règles/conditions pour l'affichage des données ?
 
 
@@ -36,15 +38,32 @@ Deux pistes sont envisagées :
 * La création d'un onglet dédié dans l'interface de Metawal. Cette option nécessite l'installation d'un package de sécurité pour ES. Ce point est bloquant actuellement. Voir https://github.com/SPW-DIG/metawal-core-geonetwork/issues/593
 * La création d'une page dédiée dans l'interface du géoportail. L'option envisagée se base sur une réplication des données publiques de l'index Metawal vers une instance ES spécifique au géoportail. Cette option ne nécessite pas l'installation du package de sécurité pour ES.
 
-### Transfert des informations de consultation GP --> MW
+### Transfert des informations de consultation du GP vers MW
+La majorité des requêtes de recherche et de consultation passe par le géoportail. Ce trafic est donc perdu pour l'analyse par les outils statistiques de Metawal. Avec l'installation d'une solution ES sur le géoportail, ces informations pourraient être récupérées et exploitées.
+
+Par ailleurs le géoportail implémente actuellement un compteur de vues sur les fiches de métadonnées. Ce compteur génère un surcroit de travail sur les serveurs Jahia. L'équipe qui gère le GP souhaite changer son fonctionnement. Ce compteur pourrait transmettre l'information du nombres de vues à Metawal à travers l'API ou un autre canal. Voir https://github.com/SPW-DIG/metawal-core-geonetwork/issues/612
+
+### Intégration de vues spécifiques du catalogue dans le géoportail
+Le géoportail souhaite offrir des vues spécifiques, hors catalogue classique, pour certains types de ressources. Par exemple afficher les ressources de type application sous forme d'app store (vue en vignettes avec quelques infos et champ de recherche).
+Aucune décision n'a pour l'heure été prise concernant le contenu et l'implémentation de ces vues spécifiques.
+L'utilisation de composants geonetwork-ui (GNUI) doit être envisagée. https://github.com/geonetwork/geonetwork-ui
 
 
-### Composants GNUI
-
-
+# Metawal et besoins internes SPW
+## Portail intranet
+## Données et informations restreintes
+**TODO :** Autres besoins à définir
 
 
 # Metawal et INSPIRE
+## Point d'accès CSW
+Tagging
+Point d'accès CSW adresse et fichier de transformation vers ISO 19139 spécifique 
+
+## Mise en conformité et validation des fiches
+Outils spécifiques
+
+## Monitoring
 
 
 # Workflow dans Metawal
@@ -53,7 +72,6 @@ Deux pistes sont envisagées :
 Attention, le passage au mode de communication ES rend caduc le processus actuel de prévisualisation des fiches.
 
 
-# Metawal et les besoins internes SPW
 
 
 # Metawal et open data
