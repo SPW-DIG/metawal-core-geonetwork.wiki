@@ -50,11 +50,22 @@ L'utilisation de composants geonetwork-ui (GNUI) doit être envisagée. https://
 
 
 # Metawal et besoins internes SPW
-## Portail intranet
-## Données et informations restreintes
+## Situation actuelle (septembre 2021)
+Le portail géomatique intranet présente des listes de données accessibles aux agents internes du SPW. Il explicite également les moyens d'accès à ces données, les noms utilisés dans les bases de données, les liens vers des ressources d'exploitation, les métadonnées, etc. Actuellement ces listes sont statiques et maintenues manuellement. 
+Exemple : https://github.com/SPW-DIG/metawal-core-geonetwork/issues/592#issuecomment-843230590
+
+## Evolution envisagée
+### Portail intranet
+Développement dans le portail intranet d'un tableau dynamique reprenant toutes les données accessibles aux agents internes SPW. Ce tableau sera alimenté par Metawal. Les fonctionnalités seront semblables à celles d’un tableau Excel : masquer des champs, filtrer et ordonner selon les valeurs des champs, sélectionner et exporter. Possibilité également d’accéder à la fiche de la ressource, éventuellement dans une vue spécifique.
+
+### Données et informations restreintes
+
+### Liste à la demande
+
+### Interface d'encodage
+
+###
 **TODO :** Autres besoins à définir
-
-
 # Metawal et INSPIRE
 ## Point d'accès CSW
 Tagging
