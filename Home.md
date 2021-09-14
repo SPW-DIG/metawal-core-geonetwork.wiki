@@ -50,9 +50,10 @@ L'utilisation de composants geonetwork-ui (GNUI) doit être envisagée. https://
 
 
 # Metawal en réponse à des besoins particuliers
+## Catalogues spécifiques
 Metawal peut être une solution aux besoins de catalogage d'un nombre de plus en plus grand de ressources, qu'elles soient géographiques ou non. L'idée est d'encoder l'ensemble de ces informations dans la base de données Metawal, mais de ne donner accès qu'à une partie des informations en fonction du public (filtre sur l'accès aux fiches et sur le contenu des fiches). Citons :
 * les ressources tombant dans le cadre de la directive INSPIRE - https://github.com/SPW-DIG/metawal-core-geonetwork/projects/17
-* les ressources du portail intranet géomatique SPW - https://github.com/SPW-DIG/metawal-core-geonetwork/projects/17
+* les ressources du portail intranet géomatique SPW - https://github.com/SPW-DIG/metawal-core-geonetwork/projects/14
 * les données non-géographiques internes au SPW
 * les données géographiques ouvertes du SPW
 * les applications géographiques du SPW
@@ -77,19 +78,11 @@ Il s'agit pour la plupart de fonctionnalités déjà existantes dans Metawal, ma
 
 La mise sur pied de ces catalogues spécifiques consistera surtout en une configuration des différents composants aux besoins spécifiques exprimés par les projets. Il sera également nécessaire de sortir certains de ces composants hors de Metawal. Ce travail a déjà été initié dans le projet Geonetwork-User Interface (GNUI) - voir https://github.com/geonetwork/geonetwork-ui
 
-
-
-## Situation actuelle (septembre 2021)
-Le portail géomatique intranet présente des listes de données accessibles aux agents internes du SPW. Il explicite également les moyens d'accès à ces données, les noms utilisés dans les bases de données, les liens vers des ressources d'exploitation, les métadonnées, etc. Actuellement ces listes sont statiques et maintenues manuellement. 
-Exemple : https://github.com/SPW-DIG/metawal-core-geonetwork/issues/592#issuecomment-843230590
-
-## Evolution envisagée
-### Portail intranet
-Développement dans le portail intranet d'un tableau dynamique reprenant toutes les données accessibles aux agents internes SPW. Ce tableau sera alimenté par Metawal. Les fonctionnalités seront semblables à celles d’un tableau Excel : masquer des champs, filtrer et ordonner selon les valeurs des champs, sélectionner et exporter. Possibilité également d’accéder à la fiche de la ressource, éventuellement dans une vue spécifique.
-
-### Données et informations restreintes
-
 ### Liste à la demande
+L'objectif est de pouvoir présenter à la demande de l’utilisateur un tableau synthétique dynamique sur un sous-ensemble de données (toutes les données relatives aux inondations, toutes les données d’un gestionnaire, toutes les données pour lesquelles on n’a pas encore statué sur leur appartenance au groupe INSPIRE, les données non-publiées d’un gestionnaire, les fiches d’un gestionnaire qui n’ont pas été mises à jour depuis 1 an…). Certains de ces tableaux ont une utilité temporaire, d’autres sont pérennes.
+L’utilisateur souhaite avoir des fonctionnalités semblables à celles d’un tableau Excel : masquer des champs, filtrer et ordonner selon les valeurs des champs, sélectionner et exporter. Il souhaite également avoir la possibilité d’accéder à la fiche complète de la ressource.
+Il est actuellement possible de créer de tels tableaux à travers l’interface Kibana, mais ces tableaux ne peuvent pas être exposés au public. La solution ne convient donc pas.
+
 
 ### Interface d'encodage
 
