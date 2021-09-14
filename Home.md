@@ -1,6 +1,8 @@
 Bienvenue sur le wiki de Metawal.
 Vous retrouvez ici les différentes rubriques liées au projet.
 
+(Work in progress)
+
 # Metawal et le Géoportail
 ## Situation actuelle (septembre 2021)
 ### Catalogue du GP : Moissonnage et mapping ISO 19139
