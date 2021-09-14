@@ -51,32 +51,32 @@ L'utilisation de composants geonetwork-ui (GNUI) doit être envisagée. https://
 
 # Metawal en réponse à des besoins particuliers
 Metawal peut être une solution aux besoins de catalogage d'un nombre de plus en plus grand de ressources, qu'elles soient géographiques ou non. L'idée est d'encoder l'ensemble de ces informations dans la base de données Metawal, mais de ne donner accès qu'à une partie des informations en fonction du public (filtre sur l'accès aux fiches et sur le contenu des fiches). Citons :
-* les ressources tombant dans le cadre de la directive INSPIRE
-* les ressources du portail intranet géomatique SPW
+* les ressources tombant dans le cadre de la directive INSPIRE - https://github.com/SPW-DIG/metawal-core-geonetwork/projects/17
+* les ressources du portail intranet géomatique SPW - https://github.com/SPW-DIG/metawal-core-geonetwork/projects/17
 * les données non-géographiques internes au SPW
 * les données géographiques ouvertes du SPW
 * les applications géographiques du SPW
 
 Pour chacune de ces applications spécifiques il est nécessaire de déployer une ou plusieurs fonctionnalités parmi les suivantes :
 * Créer ou éditer, dans une interface conviviale, une fiche contenant un ensemble spécifique de champs
-* (Valider une fiche)
+* Valider une fiche
 * Exposer les fiches pour une machine
 * Consulter les fiches (chercher, filtrer, afficher les détails)
-* Consulter un tableau synthétique des fiches (chercher, filtrer, afficher les détails, exporter)
+* Consulter un tableau synthétique des fiches (chercher, filtrer, afficher les détails, exporter) - type tableau Excel
 * Consulter des statistiques à propos du contenu du catalogue
 * Importer/exporter dans un format ou un standard particulier
 * Afficher une interface d'édition, une interface de consultation, un tableau synthétique ou des statistiques dans une page web hors de l'environnement Metawal
 
 Il s'agit pour la plupart de fonctionnalités déjà existantes dans Metawal, mais s'appliquant sur un sous-ensemble de fiches et/ou sur un sous-ensemble d'informations dans les fiches.
-* Point d'accès CSW : service de catalogage normé CSW pour la consultation ou l'édition des fiches de métadonnées - (existant) voir https://www.geonetwork-opensource.org/manuals/4.0.x/en/administrator-guide/configuring-the-catalog/csw-configuration.html
-* Portail Metawal : interface de consultation, interface d'édition et point d'accès CSW spécifiques à un sous-ensemble de fiches, dans l'environnement Metawal - (existant) voir https://www.geonetwork-opensource.org/manuals/4.0.x/en/administrator-guide/configuring-the-catalog/portal-configuration.html
-* Templates conditionnels pour la consultation - (existant) voir https://github.com/geonetwork/core-geonetwork/pull/5820
-* Templates conditionnels pour l'édition (à développer)
-* Module statistique Kibana (existant, mais la possibilité de sortir de Metawal est manquante)
-* GN-UI : Tbc
+* Point d'accès CSW : service de catalogage normé CSW pour la consultation ou l'édition des fiches de métadonnées - voir https://www.geonetwork-opensource.org/manuals/4.0.x/en/administrator-guide/configuring-the-catalog/csw-configuration.html
+* Portail Metawal : interface de consultation, interface d'édition et point d'accès CSW spécifiques à un sous-ensemble de fiches, dans l'environnement Metawal - voir https://www.geonetwork-opensource.org/manuals/4.0.x/en/administrator-guide/configuring-the-catalog/portal-configuration.html
+* Templates conditionnels pour la consultation - voir https://github.com/geonetwork/core-geonetwork/pull/5820
+* Règles spécifiques de validation - voir https://geonetwork-opensource.org/manuals/4.0.x/fra/users/administrator-guide/managing-metadata-standards/configure-validation.html
+* Module statistique Kibana 
+* API Metawal - voir https://geonetwork-opensource.org/manuals/4.0.x/eng/users/api/index.html#
 
+La mise sur pied de ces catalogues spécifiques consistera surtout en une configuration des différents composants aux besoins spécifiques exprimés par les projets. Il sera également nécessaire de sortir certains de ces composants hors de Metawal. Ce travail a déjà été initié dans le projet Geonetwork-User Interface (GNUI) - voir https://github.com/geonetwork/geonetwork-ui
 
- 
 
 
 ## Situation actuelle (septembre 2021)
