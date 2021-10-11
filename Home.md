@@ -25,15 +25,14 @@ Ce mini catalogue est géré par l'équipe Jahia, conjointement au catalogue cla
 
 ### Mapping sur base d'Elastic Search
 L’index Elastic Search (ES) de Metawal mis en place depuis la version 4 contient toute l’information pour la recherche et l’affichage des fiches. Cet index est créé et mis à jour par parsing des informations contenues dans les fiches de métadonnées et est géré par le composant ES.
-La proposition est de répliquer l'index ES vers le géoportail en remplacement du mapping actuel.
+La proposition est que le géoportail exploite ES à travers l'API Metawal en remplacement du mapping actuel.
 
-Le processus envisagé effectuera une copie partielle de l’index vers le géoportail. La copie ne concernera que les fiches publiques. Cette copie sera programmée sur base régulière (1x/24h) et pourra également être déclenchée à la demande.
-
-L’avantage du système est que le mapping entre les fiches XML et l’index est géré directement côté Metawal en ISO 19115-3. Chaque modification des règles d’encodage peut être rapidement répercutée dans l’index. La synchronisation sera aussi déclenchée depuis Metawal, lieu où s'effectuent les changements dans les fiches.
+L’avantage du système est que le mapping entre les fiches XML et l’index est géré directement côté Metawal en ISO 19115-3. Chaque modification des règles d’encodage peut être rapidement répercutée dans l’index.
 
 * Fichier de mapping ISO 19115-3 vers Index ES : https://github.com/geonetwork/core-geonetwork/tree/main/schemas/iso19115-3.2018/src/main/plugin/iso19115-3.2018/index-fields
 * Fichier de mapping ISO 19139 vers Index ES : https://github.com/geonetwork/core-geonetwork/tree/main/schemas/iso19139/src/main/plugin/iso19139/index-fields
 
+Proposition en cours de développement
 https://docs.google.com/document/d/1SPb60EhJNUWBeeD6V-u7hAUwqgglxkz7mEwUNkZSINY/edit?usp=sharing
 
 ### Statistiques
