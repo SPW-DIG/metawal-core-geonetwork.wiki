@@ -35,6 +35,9 @@ L’avantage du système est que le mapping entre les fiches XML et l’index es
 Proposition en cours de développement
 https://docs.google.com/document/d/1SPb60EhJNUWBeeD6V-u7hAUwqgglxkz7mEwUNkZSINY/edit?usp=sharing
 
+Tests d'intégration effectués précédemment
+https://docs.google.com/document/d/1ZNDJ9_cwhBhSKOKRkBVIdPOQENj_tG_7Cs4Cqp2Ew_M/edit#heading=h.9w9i98x8b3i0
+
 ### Statistiques
 L'index ES sous-tend l'affichage des tableaux de bord statistiques dans Kibana. Ces tableaux de bord ne sont actuellement (septembre 2021) consultables qu'à travers l'interface d'administration de Metawal. Le souhait est d'en rendre certains publics.
 Deux pistes sont envisagées :
