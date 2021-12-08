@@ -33,9 +33,10 @@ L’avantage du système est que le mapping entre les fiches XML et l’index es
 * Fichier de mapping ISO 19139 vers Index ES : https://github.com/geonetwork/core-geonetwork/tree/main/schemas/iso19139/src/main/plugin/iso19139/index-fields
 
 Proposition en cours de développement
-https://docs.google.com/document/d/1SPb60EhJNUWBeeD6V-u7hAUwqgglxkz7mEwUNkZSINY/edit?usp=sharing
+https://walloniegov.sharepoint.com/:w:/r/sites/Metawal-Goportail/Documents%20partages/General/Le%20catalogue%20du%20G%C3%A9oportail%20via%20l%27API%20Metawal.docx?d=w3bc12f8940474225aa0a647ec309ee25&csf=1&web=1&e=enS5Ri (ancienne référence : https://docs.google.com/document/d/1SPb60EhJNUWBeeD6V-u7hAUwqgglxkz7mEwUNkZSINY/edit?usp=sharing)
 
-Mapping GP-MW, incluant le mapping avec l'index ES : https://docs.google.com/spreadsheets/d/1xdgcEpgRsSf59CdtKrzQ0fu1qvxFKVdf91XsccMHApI/edit?usp=sharing
+Mapping GP-MW, incluant le mapping avec l'index ES : https://walloniegov.sharepoint.com/:x:/r/sites/Metawal-Goportail/Documents%20partages/General/Mapping%20Geoportail%20Metawal.xlsx?d=w3b60e03a087848228df6e5ef6e5892d2&csf=1&web=1&e=48ENCJ
+(ancienne référence : https://docs.google.com/spreadsheets/d/1xdgcEpgRsSf59CdtKrzQ0fu1qvxFKVdf91XsccMHApI/edit?usp=sharing)
 
 Tests d'intégration effectués précédemment
 https://docs.google.com/document/d/1ZNDJ9_cwhBhSKOKRkBVIdPOQENj_tG_7Cs4Cqp2Ew_M/edit#heading=h.9w9i98x8b3i0
