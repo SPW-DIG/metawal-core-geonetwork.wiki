@@ -3,7 +3,7 @@ Tableau des version de Metawal actuellement déployées par environnement.
 
 | Environnement| Version |
 | ------ | ------ |
-| PROD | 4.2.3 |
+| <span style="color:red"> PROD </span> | 4.2.3 |
 | VALID | 4.2.3 |
 | TEST | 4.4.x |
 
