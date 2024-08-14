@@ -1,5 +1,5 @@
 # Versions déployées
-Tableau des version de Metawal actuellement déployées par environnement.
+Tableau des versions de Metawal actuellement déployées par environnement.
 
 | Environnement| Version |
 | ------ | ------ |
