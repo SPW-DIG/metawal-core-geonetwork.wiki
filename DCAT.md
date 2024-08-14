@@ -16,8 +16,6 @@ See
 ## Vue hiérarchique des profils DCAT
 ![image](https://github.com/user-attachments/assets/e516662f-becb-461c-8378-d3ae409274ad)
 
-ISO-19115-3 to DCAT Mapping
-
 ## Structure de la solution
 
 ![image](https://github.com/user-attachments/assets/c87bd123-be5e-4fb5-a637-8f9f37800531)
