@@ -12,3 +12,7 @@
 See
 
 [https://github.com/geonetwork/core-geonetwork/pull/7600](https://github.com/geonetwork/core-geonetwork/pull/7600)
+
+## Vue hiérarchique des profils DCAT
+![image](https://github.com/user-attachments/assets/e516662f-becb-461c-8378-d3ae409274ad)
+
