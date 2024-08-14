@@ -20,6 +20,8 @@ ISO-19115-3 to DCAT Mapping
 
 ## Structure de la solution
 
+![image](https://github.com/user-attachments/assets/c87bd123-be5e-4fb5-a637-8f9f37800531)
+
 Les fiches sont stockées en XML au format ISO 19115-3 dans Postgres.
 Elastic Search est utilisé pour indexer certaines propriétés de ces fiches (facilitant ainsi leur recherche)
 Ces fiches ne sont pas modélisées (mappées) en Objets Java.
