@@ -8,6 +8,9 @@ Le Géoportail réplique une partie du contenu de Metawal
 * En test : Moissonnage du point d'accès GéoportailWal via API 1x/24h + à la demande pour alimenter le catalogue du Géoportail
 Référence pour le mapping : xxx
 
+## Nombre de vue des fiches
+* Depuis le catalogue, le GP augmente le compteur de vues de fiches via la méthode xx
+
 ## Page Mapstore
 Le Géoportail consomme en direct Metawal
 * En prod : Utilisation des webcomposants v4 pour la page Mapstore
