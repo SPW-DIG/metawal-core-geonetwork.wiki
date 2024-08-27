@@ -180,3 +180,42 @@ toggleButtonStyle='{"bg":"rgb(204 0 0)", "bg_active":"rgb(204 0 0)","text_color"
 
 <script src="https://metawal.wallonie.be/geonetwork/catalog/lib/icho/runtime.esm.js"  type="module"></script><script src="https://metawal.wallonie.be/geonetwork/catalog/lib/icho/polyfills.esm.js" type="module"></script><script src="https://metawal.wallonie.be/geonetwork/catalog/lib/icho/main.esm.js" type="module"></script>
 ```
+
+### 5. Tableau des licences SPW
+https://metawal.wallonie.be/geonetwork/srv/api/pages/fre/licenceall/content
+
+Page présentant un tableau des données utilisant au moins une licence spécifique SPW (tout type)
+
+```html
+<!DOCTYPE html>
+<html lang="fr"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    
+<title>Tableau des données utilisant des licences SPW</title>
+<link href="https://metawal.wallonie.be/geonetwork/catalog/lib/icho/styles.css" rel="stylesheet" />
+<link href="https://metawal.wallonie.be/geonetwork/catalog/lib/icho/main.css" rel="stylesheet" />
+<div style="margin: 2.5em">
+<catalogue-results-table 
+catalogueurl="https://metawal.wallonie.be/geonetwork/srv" 
+fields='
+    {"columnName":"Nom de la donnée","columnIndex":"resourceTitleObject","columnJsonPath":"$.langfre","columnWidth":"2"} |
+    {"columnName":"GUID","columnIndex":"_id","columnJsonPath":"","columnWidth":"2"} |
+    {"columnName":"CGA","columnIndex":"mw-gp-constraintsObject","columnJsonPath":"$[?(/CGA/.test(@.link))].link","columnWidth":"2"} |
+	{"columnName":"CPA-TypeA1","columnIndex":"mw-gp-constraintsObject","columnJsonPath":"$[?(/CPA-TypeA1/.test(@.link))].link","columnWidth":"1"} |
+	{"columnName":"CPA-TypeC4","columnIndex":"mw-gp-constraintsObject","columnJsonPath":"$[?(/CPA-TypeC4/.test(@.link))].link","columnWidth":"1"} |
+	{"columnName":"CPA-TypeD1","columnIndex":"mw-gp-constraintsObject","columnJsonPath":"$[?(/CPA-TypeD1/.test(@.link))].link","columnWidth":"1"} |
+	{"columnName":"CGU","columnIndex":"mw-gp-constraintsObject","columnJsonPath":"$[?(/CGU/.test(@.link))].link","columnWidth":"2"} |
+	{"columnName":"CPU-TypeC","columnIndex":"mw-gp-constraintsObject","columnJsonPath":"$[?(/CPU-TypeC/.test(@.link))].link","columnWidth":"1"} |
+	{"columnName":"CPU-TypeA","columnIndex":"mw-gp-constraintsObject","columnJsonPath":"$[?(/CPU-TypeA/.test(@.link))].link","columnWidth":"1"} |
+	{"columnName":"CPU-TypeB","columnIndex":"mw-gp-constraintsObject","columnJsonPath":"$[?(/CPU-TypeB/.test(@.link))].link","columnWidth":"1"}
+	' 
+filter="+(resourceType:dataset or resourceType:series)" 
+filterfield="mw-gp-constraintsObject.link" 
+fulltextfilter="mw_default_query"
+size="20" 
+sortby="mw-gp-localIdentifier" 
+sorttype="asc" 
+>
+</catalogue-results-table>
+</div>
+<script src="https://metawal.wallonie.be/geonetwork/catalog/lib/icho/runtime.esm.js"  type="module"></script><script src="https://metawal.wallonie.be/geonetwork/catalog/lib/icho/polyfills.esm.js" type="module"></script><script src="https://metawal.wallonie.be/geonetwork/catalog/lib/icho/main.esm.js" type="module"></script>
+```
