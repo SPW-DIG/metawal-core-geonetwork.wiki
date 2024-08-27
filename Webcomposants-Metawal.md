@@ -3,7 +3,8 @@
 Documentation : https://spw-dig.github.io/icho/
 
 ## Configurations créées
-### 1. Mapstore Géoportail - https://geoportail.wallonie.be/mapstore
+### 1. Mapstore Géoportail
+https://geoportail.wallonie.be/mapstore
 
 Ce composant affiche les applications dans le géoportail sous forme de 'cards'
 
@@ -45,8 +46,12 @@ sortbylist='{"sortIndexRef":"resourceTitleObject.default.keyword", "sortName":"T
 <script src=https://metawal.wallonie.be/geonetwork/catalog/lib/icho/polyfills.esm.js type="module"></script>
 <script src=https://metawal.wallonie.be/geonetwork/catalog/lib/icho/main.esm.js type="module"></script>
 ```
+<br>   
 
-### 2. Tableau des données intranet - https://intranet.spw.wallonie.be/accueil-geomatique/donnees-accessibles/intranet-data-table-1.html
+
+### 2. Tableau des données intranet
+https://intranet.spw.wallonie.be/accueil-geomatique/donnees-accessibles/intranet-data-table-1.html
+
 Présente les données accessibles en interne SPW sous forme compacte, avec des informations d'exploitation utiles.
 
 ```html
@@ -85,4 +90,48 @@ fields='
 </div>
 
 ````
+<br>   
+
+
+### 3. Mapstore intranet
+https://intranet.spw.wallonie.be/accueil-geomatique/webgis.html
+
+Liste des applications WebGIS accessibles en interne au SPW
+
+```
+<link href="https://metawal4.test.wallonie.be/geonetwork/catalog/lib/icho/styles.css" rel="stylesheet" />
+<link href="https://metawal4.test.wallonie.be/geonetwork/catalog/lib/icho/main.css" rel="stylesheet" />
+
+<div style="margin: 2.5em">
+<catalogue-results-card 
+catalogueurl="https://metawal4.test.wallonie.be/geonetwork/mapstore-intranet" 
+fields='{
+	"imageIndex": "overview", "imageJsonPath":"$[0].url",
+	"titleIndex": "resourceTitleObject", "titleJsonPath":"$.default", "titleSize":"h4",
+	"subTitleIndex": "ownerOrgForResource", "subTitleJsonPath":"",
+	"textIndex": "purposeObject", "textJsonPath":"$.default",
+	"linkIndex": "mw-gp-thematicMap", "linkJsonPath":"$[0].urlObject.default", "linkIcon":"map", "linkButtonColor":"#0676C5", "linkHook":"Découvrir",
+	"additionalInfoIndex":"cl_accessConstraints", "additionalInfoJsonPath":"$[0].key"
+	}'
+filter='+(resourceType:application) -(th_infraSIG.default:Reporting_INSPIRE) -(cl_status.key:obsolete)' 
+fulltextfilter="resourceTitleObject.default, resourceHookAbstractObject.default"
+search_placeholder="Recherche libre"
+filterfield_2="th_Themes_geoportail_wallon_hierarchy.default"
+filterfield_2_placeholder="Thème"
+filterfield="resourceTypeNameObject.default"
+filterfield_placeholder="Type d'application" 
+linkmdt="false"
+imageheight="172" 
+itemsperrow="3" size="12" marginx="1.2" margintoolsbottom="1.5" marginbottom="2" 
+sorttype="desc" sortby="popularity"
+sortbylist='{"sortIndexRef":"resourceTitleObject.default.keyword", "sortName":"Titre"} | {"sortIndexRef":"popularity", "sortName":"Popularité"}'
+> 
+</catalogue-results-card>
+</div>
+
+<script src="https://metawal.wallonie.be/geonetwork/catalog/lib/icho/runtime.esm.js"  type="module"></script>
+<script src="https://metawal.wallonie.be/geonetwork/catalog/lib/icho/polyfills.esm.js" type="module"></script>
+<script src="https://metawal.wallonie.be/geonetwork/catalog/lib/icho/main.esm.js" type="module"></script>
+```
+<br>   
 
