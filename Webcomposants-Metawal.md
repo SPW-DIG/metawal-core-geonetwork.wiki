@@ -200,13 +200,13 @@ fields='
     {"columnName":"Nom de la donnée","columnIndex":"resourceTitleObject","columnJsonPath":"$.langfre","columnWidth":"2"} |
     {"columnName":"GUID","columnIndex":"_id","columnJsonPath":"","columnWidth":"2"} |
     {"columnName":"CGA","columnIndex":"mw-gp-constraintsObject","columnJsonPath":"$[?(/CGA/.test(@.link))].link","columnWidth":"2"} |
-	{"columnName":"CPA-TypeA1","columnIndex":"mw-gp-constraintsObject","columnJsonPath":"$[?(/CPA-TypeA1/.test(@.link))].link","columnWidth":"1"} |
-	{"columnName":"CPA-TypeC4","columnIndex":"mw-gp-constraintsObject","columnJsonPath":"$[?(/CPA-TypeC4/.test(@.link))].link","columnWidth":"1"} |
-	{"columnName":"CPA-TypeD1","columnIndex":"mw-gp-constraintsObject","columnJsonPath":"$[?(/CPA-TypeD1/.test(@.link))].link","columnWidth":"1"} |
-	{"columnName":"CGU","columnIndex":"mw-gp-constraintsObject","columnJsonPath":"$[?(/CGU/.test(@.link))].link","columnWidth":"2"} |
-	{"columnName":"CPU-TypeA","columnIndex":"mw-gp-constraintsObject","columnJsonPath":"$[?(/CPU-TypeA/.test(@.link))].link","columnWidth":"1"} |
-	{"columnName":"CPU-TypeB","columnIndex":"mw-gp-constraintsObject","columnJsonPath":"$[?(/CPU-TypeB/.test(@.link))].link","columnWidth":"1"} |
-	{"columnName":"CPU-TypeC","columnIndex":"mw-gp-constraintsObject","columnJsonPath":"$[?(/CPU-TypeC/.test(@.link))].link","columnWidth":"1"} 
+    {"columnName":"CPA-TypeA1","columnIndex":"mw-gp-constraintsObject","columnJsonPath":"$[?(/CPA-TypeA1/.test(@.link))].link","columnWidth":"1"} |
+    {"columnName":"CPA-TypeC4","columnIndex":"mw-gp-constraintsObject","columnJsonPath":"$[?(/CPA-TypeC4/.test(@.link))].link","columnWidth":"1"} |
+    {"columnName":"CPA-TypeD1","columnIndex":"mw-gp-constraintsObject","columnJsonPath":"$[?(/CPA-TypeD1/.test(@.link))].link","columnWidth":"1"} |
+    {"columnName":"CGU","columnIndex":"mw-gp-constraintsObject","columnJsonPath":"$[?(/CGU/.test(@.link))].link","columnWidth":"2"} |
+    {"columnName":"CPU-TypeA","columnIndex":"mw-gp-constraintsObject","columnJsonPath":"$[?(/CPU-TypeA/.test(@.link))].link","columnWidth":"1"} |
+    {"columnName":"CPU-TypeB","columnIndex":"mw-gp-constraintsObject","columnJsonPath":"$[?(/CPU-TypeB/.test(@.link))].link","columnWidth":"1"} |
+    {"columnName":"CPU-TypeC","columnIndex":"mw-gp-constraintsObject","columnJsonPath":"$[?(/CPU-TypeC/.test(@.link))].link","columnWidth":"1"} 
 	' 
 filter="+(resourceType:dataset or resourceType:series)" 
 filterfield="mw-gp-constraintsObject.link" 
@@ -219,3 +219,106 @@ sorttype="asc"
 </div>
 <script src="https://metawal.wallonie.be/geonetwork/catalog/lib/icho/runtime.esm.js"  type="module"></script><script src="https://metawal.wallonie.be/geonetwork/catalog/lib/icho/polyfills.esm.js" type="module"></script><script src="https://metawal.wallonie.be/geonetwork/catalog/lib/icho/main.esm.js" type="module"></script>
 ```
+<br>   
+
+
+### 6. Demo - Tableau des relations entre les données
+https://metawal.wallonie.be/geonetwork/srv/api/pages/fre/demorelated/content
+
+Tableau des relations entre les données (filiation, etc)
+
+```html
+<!DOCTYPE html>
+<html lang="fr"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+   
+<title>Related demo</title>
+	
+<link href="https://metawal.wallonie.be/geonetwork/catalog/lib/icho/styles.css" rel="stylesheet" />
+<link href="https://metawal.wallonie.be/geonetwork/catalog/lib/icho/main.css" rel="stylesheet" />
+
+<div style="margin: 2.5em">
+<h1>Données associées</h1>
+
+<catalogue-results-table
+catalogueurl="https://metawal.wallonie.be/geonetwork/srv"
+fields='
+    {"columnName":"Nom de la donnée","columnIndex":"resourceTitleObject","columnJsonPath":"$.langfre","columnWidth":"2"} |
+    {"columnName":"Identifiant","columnIndex":"mw-gp-localIdentifier","columnJsonPath":"","columnWidth":"2"} |
+    {"columnName":"Fait partie de","columnIndex":"related","columnJsonPath":"$.parent[*]._source.resourceTitleObject.langfre","columnWidth":"2" , "columnIcon":"th","columnFormatter":"withtext"} |
+    {"columnName":"Est constitué de","columnIndex":"related","columnJsonPath":"$.children[*]._source.resourceTitleObject.langfre","columnWidth":"2", "columnIcon":"th","columnFormatter":"withtext"} |
+    {"columnName":"Sert de source pour","columnIndex":"related","columnJsonPath":"$.hassources[*]._source.resourceTitleObject.langfre","columnWidth":"2", "columnIcon":"th","columnFormatter":"withtext"}|
+    {"columnName":"Est dérivé de","columnIndex":"related","columnJsonPath":"$.sources[*]._source.resourceTitleObject.langfre","columnWidth":"2", "columnIcon":"th","columnFormatter":"withtext"} |
+    {"columnName":"Est une révision de","columnIndex":"related","columnJsonPath":"$.siblings[?(@.properties.associationType==\"revisionOf\")]._source.resourceTitleObject.default","columnWidth":"2", "columnIcon":"th","columnFormatter":"withtext"}|
+    {"columnName":"En lien avec","columnIndex":"related","columnJsonPath":"$.associated[*]._source.resourceTitleObject.default","columnWidth":"2", "columnIcon":"th","columnFormatter":"withtext"}
+	'
+size="10"
+fulltextfilter="mw_default_query"
+filter="+(resourceType:dataset or resourceType:series)"
+filterfield="resourceType"
+sortby="mw-gp-localIdentifier"
+sorttype="asc"
+>
+</catalogue-results-table>
+</div>
+<script src="https://metawal.wallonie.be/geonetwork/catalog/lib/icho/runtime.esm.js"  type="module"></script>
+<script src="https://metawal.wallonie.be/geonetwork/catalog/lib/icho/polyfills.esm.js" type="module"></script>
+<script src="https://metawal.wallonie.be/geonetwork/catalog/lib/icho/main.esm.js" type="module"></script>
+</html>
+```
+<br>   
+
+
+### 7. Liste des données de la DGO3 pour le portail environnement
+
+
+
+```html
+
+```
+<br>   
+
+
+### 8. Liste des données HVD
+
+
+
+```html
+
+```
+<br>   
+
+
+# Webcomposants v5
+
+## Configurations
+### 1. Mapstore Géoportail
+To do
+<br>   
+
+### 2. Tableau des données intranet
+To do
+<br>  
+
+### 3. Mapstore intranet
+To do
+<br>  
+
+### 4. Tableau des licences spécifiques
+To do
+<br>  
+
+### 5. Tableau des licences SPW
+Utile sous forme de Webcomposant ?
+<br>  
+
+### 6. Demo - Tableau des relations entre les données
+To do
+<br>  
+
+### 7. Liste des données de la DGO3 pour le portail environnement
+To do
+<br>  
+
+### 8. Liste des données HVD
+To do
+<br>  
