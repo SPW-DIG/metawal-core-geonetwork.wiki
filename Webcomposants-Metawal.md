@@ -96,9 +96,9 @@ fields='
 ### 3. Mapstore intranet
 https://intranet.spw.wallonie.be/accueil-geomatique/webgis.html
 
-Liste des applications WebGIS accessibles en interne au SPW
+Liste des applications WebGIS accessibles en interne au SPW, sous forme de 'cards'
 
-```
+```html
 <link href="https://metawal4.test.wallonie.be/geonetwork/catalog/lib/icho/styles.css" rel="stylesheet" />
 <link href="https://metawal4.test.wallonie.be/geonetwork/catalog/lib/icho/main.css" rel="stylesheet" />
 
@@ -135,3 +135,48 @@ sortbylist='{"sortIndexRef":"resourceTitleObject.default.keyword", "sortName":"T
 ```
 <br>   
 
+### 4. Tableau des licences spécifiques
+https://metawal.wallonie.be/geonetwork/srv/api/pages/fre/licences/content
+
+Ca tableau reprend les données qui sont disponibles sous licences spécifiques, à destination du helpdesk pour la gestion des demandes d'accès aux données.
+
+```html
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    
+<title>Tableau des données à licences particulières</title>
+
+<link href="https://metawal.wallonie.be/geonetwork/catalog/lib/icho/styles.css" rel="stylesheet" />
+<link href="https://metawal.wallonie.be/geonetwork/catalog/lib/icho/main.css" rel="stylesheet" />
+
+<div style="margin: 2.5em">
+
+<catalogue-results-table 
+catalogueurl="https://metawal.wallonie.be/geonetwork/srv" 
+fields='
+   {"columnName":"Nom de la donnée","columnIndex":"resourceTitleObject","columnJsonPath":"$.langfre","columnWidth":"2"} |
+   {"columnName":"GUID","columnIndex":"_id","columnJsonPath":"","columnWidth":"3"} |
+   {"columnName":"CGA","columnIndex":"mw-gp-constraintsObject","columnJsonPath":"$[?(/CGA/.test(@.link))].link","columnWidth":"2"} |
+   {"columnName":"CPA","columnIndex":"mw-gp-constraintsObject","columnJsonPath":"$[?(/CPA/.test(@.link))].link","columnWidth":"2"} |
+   {"columnName":"CGU","columnIndex":"mw-gp-constraintsObject","columnJsonPath":"$[?(/CGU/.test(@.link))].link","columnWidth":"2"} |
+   {"columnName":"CPU","columnIndex":"mw-gp-constraintsObject","columnJsonPath":"$[?(/CPU/.test(@.link))].link","columnWidth":"2"} 
+' 
+
+filter="+(resourceType:dataset or resourceType:series) -(th_infraSIG.default:Reporting INSPIRE) -(cl_status.key:obsolete) +(mw-gp-constraintsObject.link:*DataSPW-CPA-TypeD1* or mw-gp-constraintsObject.link:*DataSPW-CPA-TypeB2*.pdf or mw-gp-constraintsObject.link:*DataSPW-CPA-TypeA1*.pdf)" 
+filterfield="mw-gp-constraintsObject.link" 
+fulltextfilter="mw_default_query"
+size="25" 
+sortby="mw-gp-localIdentifier" 
+sorttype="asc" 
+togglefilterfield="mw-gp-constraintsObject.link" 
+toggleismultiselect="true" 
+togglelabel='{"label": "Licence A1", "value": "https://geoportail.wallonie.be/files/documents/ConditionsSPW/DataSPW-CPA-TypeA1.pdf"} | {"label": "Licence B2", "value": "https://geoportail.wallonie.be/files/documents/ConditionsSPW/DataSPW-CPA-TypeB2.pdf"} |{"label": "Licence D1", "value": "https://geoportail.wallonie.be/files/documents/ConditionsSPW/DataSPW-CPA-TypeD1.pdf"}'
+toggleButtonStyle='{"bg":"rgb(204 0 0)", "bg_active":"rgb(204 0 0)","text_color":"rgb(200 200 200)","text_color_active":"white"}'
+>
+</catalogue-results-table>
+</div>
+
+<script src="https://metawal.wallonie.be/geonetwork/catalog/lib/icho/runtime.esm.js"  type="module"></script><script src="https://metawal.wallonie.be/geonetwork/catalog/lib/icho/polyfills.esm.js" type="module"></script><script src="https://metawal.wallonie.be/geonetwork/catalog/lib/icho/main.esm.js" type="module"></script>
+```
