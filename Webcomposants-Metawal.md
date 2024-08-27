@@ -1,0 +1,88 @@
+# Webcomposants v4
+
+Documentation : https://spw-dig.github.io/icho/
+
+## Configurations créées
+### 1. Mapstore Géoportail - https://geoportail.wallonie.be/mapstore
+
+Ce composant affiche les applications dans le géoportail sous forme de 'cards'
+
+```html
+<link href=https://metawal.wallonie.be/geonetwork/catalog/lib/icho/styles.css rel="stylesheet" />
+<link href=https://metawal.wallonie.be/geonetwork/catalog/lib/icho/main.css rel="stylesheet" />
+
+<div style="margin: 2.5em">
+
+<catalogue-results-card 
+catalogueurl=https://metawal.wallonie.be/geonetwork/mapstore 
+fields='{
+     "imageIndex": "overview", "imageJsonPath":"$[0].url",
+     "titleIndex": "resourceTitleObject", "titleJsonPath":"$.default", "titleSize":"h4",
+     "subTitleIndex": "ownerOrgForResource", "subTitleJsonPath":"",
+     "textIndex": "resourceHookAbstractObject", "textJsonPath":"$.default",
+     "linkIndex": "mw-gp-thematicMap", "linkJsonPath":"$[0].urlObject.default", "linkIcon":"map", "linkButtonColor":"#0676C5", "linkHook":"Découvrir",
+     "additionalInfoIndex":"cl_accessConstraints", "additionalInfoJsonPath":"$[0].key"
+     }
+     '
+
+filter="+(resourceType:application) -(th_infraSIG.default:Reporting_INSPIRE) -(cl_status.key:obsolete)" 
+fulltextfilter="resourceHookAbstractObject.langfre, resourceTitleObject.langfre"
+search_placeholder="Recherche libre"
+filterfield_2="th_Themes_geoportail_wallon_hierarchy.default"
+filterfield_2_placeholder="Thème"
+filterfield="ownerOrgForResource"
+filterfield_placeholder="Propriétaire" 
+linkmdt="false"
+imageheight="172" 
+itemsperrow="3" size="12" marginx="1.2" margintoolsbottom="1.5" marginbottom="2" 
+sorttype="asc" sortby="resourceTitleObject.default.keyword"
+sortbylist='{"sortIndexRef":"resourceTitleObject.default.keyword", "sortName":"Titre"} | {"sortIndexRef":"popularity", "sortName":"Popularité"}'
+> 
+</catalogue-results-card>
+</div>
+
+<script src=https://metawal.wallonie.be/geonetwork/catalog/lib/icho/runtime.esm.js  type="module"></script>
+<script src=https://metawal.wallonie.be/geonetwork/catalog/lib/icho/polyfills.esm.js type="module"></script>
+<script src=https://metawal.wallonie.be/geonetwork/catalog/lib/icho/main.esm.js type="module"></script>
+```
+
+### 2. Tableau des données intranet - https://intranet.spw.wallonie.be/accueil-geomatique/donnees-accessibles/intranet-data-table-1.html
+Présente les données accessibles en interne SPW sous forme compacte, avec des informations d'exploitation utiles.
+
+```html
+<link href="https://metawal.wallonie.be/geonetwork/catalog/lib/icho/styles.css" rel="stylesheet" />
+<link href="https://metawal.wallonie.be/geonetwork/catalog/lib/icho/main.css" rel="stylesheet" />
+<div style="margin: 2.5em">
+<p>&nbsp;</p>
+<catalogue-results-table catalogueurl="https://metawal.wallonie.be/geonetwork/intranet" 
+fields='
+    {"columnName":"Nom de la donnée","columnIndex":"resourceTitleObject","columnJsonPath":"$.langfre","columnWidth":"2"} |
+    {"columnName":"Nom de la donnée","columnIndex":"overview","columnJsonPath":"$[0].url","columnWidth":"2"} |
+    {"columnName":"Identifiant","columnIndex":"mw-gp-localIdentifier","columnJsonPath":"","columnWidth":"2"} |
+    {"columnName":"Type","columnIndex":"resourceType","columnJsonPath":"$[0]","columnIcon":{"series":"copy outline","dataset":"file outline"},"columnLabel":{"series":"blue","dataset":"teal"},"columnFormatter":"withouttext","columnWidth":"1"} |
+    {"columnName":"BD","columnIndex":"mw-gp-localIdentifierCodespace","columnJsonPath":"","columnValue":{"BE.SPW.INFRASIG.GINET":"G","BE.SPW.INFRASIG.CARTON":"I","BE.SPW.INFRASIG.ENTREPOT":"E"},"columnLabel":{"BE.SPW.INFRASIG.GINET":"green","BE.SPW.INFRASIG.CARTON":"pink","BE.SPW.INFRASIG.ENTREPOT":"yellow"},"columnWidth":"1"} |
+    {"columnName":"Statut","columnIndex":"cl_status","columnJsonPath":"$[0].key","columnPopup":"true","columnIcon":{"onGoing":"sync alternate","completed":"check","obsolete":"ban","planned":"calendar alternate outline","superseded":"ban"}, "columnIconColor":{"onGoing":"violet","completed":"green","obsolete":"red","planned":"orange","superseded":"red"},"columnFormatter":"withouttext","columnWidth":"1"}  |
+    {"columnName":"Modèle et légende","columnIndex":"link","columnJsonPath":"$[?(@.function==\"featureCatalogue\")].url","columnIcon":"th","columnWidth":"2"} |
+    {"columnName":"Modèle et légende","columnIndex":"link","columnJsonPath":"$[?(@.function==\"legend\")].url","columnIcon":"paint brush","columnWidth":"2"} |
+    {"columnName":"Consulter (applications et services)","columnIndex":"mw-gp-thematicMap","columnJsonPath":"$[*].url","columnIcon":"map","columnWidth":"3"} |
+    {"columnName":"Consulter (applications et services)","columnIndex":"mw-gp-allWebServices","columnJsonPath":"$[*].url","columnIcon":"world","columnWidth":"3"}|
+    {"columnName":"Crédits","columnIndex":"resourceCreditObject","columnJsonPath":"$[0].langfre","columnWidth":"2"}|
+    {"columnName":"Note","columnIndex":"supplementalInformationObject","columnJsonPath":"$.langfre","columnWidth":"3"}
+	'
+	filter="+(resourceType:dataset or resourceType:series)" 
+	filterfield="th_Themes_geoportail_wallon_hierarchy.default" 
+	size="25" sortby="mw-gp-localIdentifier" 
+	sorttype="asc" 
+	togglebuttonstyle='{"bg":"rgb(204 0 0)", "bg_active":"rgb(204 0 0)","text_color":"rgb(200 200 200)","text_color_active":"white"}' 
+	togglefilterfield="mw-gp-localIdentifierCodespace" 
+	toggleismultiselect="true" 
+	togglelabel='{"label": "BDREF SIG ARNE", "value": "BE.SPW.INFRASIG.GINET"} | {"label": "BD_INFRASIG", "value": "BE.SPW.INFRASIG.CARTON"} | {"label": "ENTREPOT", "value": "BE.SPW.INFRASIG.ENTREPOT"}'
+	> 
+<script src="https://metawal.wallonie.be/geonetwork/catalog/lib/icho/runtime.esm.js"  type="module"></script>
+<script src="https://metawal.wallonie.be/geonetwork/catalog/lib/icho/polyfills.esm.js" type="module"></script>
+<script src="https://metawal.wallonie.be/geonetwork/catalog/lib/icho/main.esm.js" type="module"></script>
+</catalogue-results-table>
+</div>
+
+````
+
