@@ -4,9 +4,13 @@ Cette page recense et décrit les liens connus entre Metawal et d'autres applica
 ## Catalogue
 Le Géoportail réplique une partie du contenu de Metawal
 * En prod : Moissonnage du point d'accès GeoportailWal en CSW 1x/24h + à la demande pour alimenter le catalogue du Géoportail (à vérifier si c'est pas déjà via API)
-* En valid : ?
-* En test : Moissonnage du point d'accès GéoportailWal via API 1x/24h + à la demande pour alimenter le catalogue du Géoportail
-Référence pour le mapping : xxx
+
+* En valid et en test : Moissonnage du point d'accès GéoportailWal via API 1x/24h + à la demande pour alimenter le catalogue du Géoportail
+
+Référence pour le mapping : [Mapping Géoportail Metawal](https://walloniegov.sharepoint.com/:x:/r/sites/Metawal-Goportail/Documents%20partages/General/Mapping%20Geoportail%20Metawal.xlsx?d=w3b60e03a087848228df6e5ef6e5892d2&csf=1&web=1&e=6g5172)
+
+![image](https://github.com/user-attachments/assets/e92552cf-1454-4989-92be-0d7107c0c5bb)
+
 
 ## Nombre de vue des fiches
 * Depuis le catalogue, le GP augmente le compteur de vues de fiches via la méthode xx
