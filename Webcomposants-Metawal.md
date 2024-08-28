@@ -320,5 +320,25 @@ To do
 <br>  
 
 ### 8. Liste des données HVD
-To do
+https://metawal.wallonie.be/geonetwork/srv/api/pages/fre/hvd/content
+Présente une liste des données HVD, leur statut de publication et les liens d'accès
+
+```html
+<div style="margin: 10px">
+    
+<script src="https://apps.titellus.net/webcomponents/main.js" type="module"></script>
+<link rel="stylesheet" href="https://apps.titellus.net/webcomponents/styles.css" media="all" onload="this.media='all'">
+<gc-search-results-table-component
+          api-url="https://metawal.wallonie.be/geonetwork/srv/api"
+          filter="+th_high-value-dataset-category.link:* +isTemplate:n +isPublishedToAll:true -resourceType:service -resourceType:application"
+          size="15"
+          list-of-label="Aperçu,Titre,Type,Catégories HVD,Législations,Status,API,Organisme"
+          list-of-field="overview[*],resourceTitleObject.default,resourceType[0],th_high-value-dataset-category[*],th_high-value-dataset-applicable-legislation[*],cl_status[0].default,link[?(@.protocol == 'OGC:WMS' || @.protocol == 'OGC:WFS' || @.protocol == 'ESRI:REST' || @.protocol == 'atom:feed')],ownerOrgForResource_tree"
+          list-of-filter="resourceType,th_high-value-dataset-category.default,th_high-value-dataset-applicable-legislation.default,cl_status.default,ownerOrgForResourceObject.default"
+          landing-page="https://geodata.wallonie.be/id/${uuid}"
+          landing-page-link-on="resourceTitleObject.default"
+          scroll-height="80vh"></gc-search-results-table-component>
+</div>
+```
+
 <br>  
