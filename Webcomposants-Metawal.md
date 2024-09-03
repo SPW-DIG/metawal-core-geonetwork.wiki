@@ -283,7 +283,57 @@ sorttype="asc"
 
 
 ```html
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <title>Tableau HVD version 4</title>
+  </head>
+ <body>
 
+<link href="https://metawal.wallonie.be/geonetwork/catalog/lib/icho/styles.css" rel="stylesheet" />
+<link href="https://metawal.wallonie.be/geonetwork/catalog/lib/icho/main.css" rel="stylesheet" />
+
+<div style="margin: 2.5em">
+<p>     </p>
+<h1>Tableau des données HVD</h1>
+<p>     </p>
+<catalogue-results-table 
+catalogueurl="https://metawal.wallonie.be/geonetwork/hvd" 
+fields='
+    {"columnName":"Aperçu","columnIndex":"overview","columnJsonPath":"$[0].url","columnWidth":"1"} |
+    {"columnName":"Titre","columnIndex":"resourceTitleObject","columnJsonPath":"$.langfre","columnWidth":"3"} |
+    {"columnName":"Type","columnIndex":"resourceType","columnJsonPath":"$[0]","columnIcon":{"series":"copy outline","dataset":"file outline"},"columnLabel":{"series":"blue","dataset":"teal"},"columnFormatter":"withouttext","columnWidth":"1"} |
+    {"columnName":"Catégories HVD","columnIndex":"th_high-value-dataset-category","columnJsonPath":"$[*].default","columnWidth":"2"} |
+    {"columnName":"Législations","columnIndex":"th_high-value-dataset-applicable-legislation","columnJsonPath":"$[*].default","columnWidth":"1"} |
+    {"columnName":"Statut","columnIndex":"cl_status","columnJsonPath":"$[0].default","columnWidth":"1"}  |
+    {"columnName":"Lien API","columnIndex":"link","columnJsonPath":"$[?(@.protocol==\"atom:feed\")].urlObject.default","columnIcon":"arrow alternate circle down","columnWidth":"3"} |
+    {"columnName":"Lien API","columnIndex":"link","columnJsonPath":"$[?(@.protocol==\"OGC:WFS\")].urlObject.default","columnIcon":"arrow alternate circle down","columnWidth":"3"} |
+    {"columnName":"Lien API","columnIndex":"link","columnJsonPath":"$[?(@.protocol==\"OGC:WMS\")].urlObject.default","columnIcon":"eye","columnWidth":"3"} |
+    {"columnName":"Lien API","columnIndex":"link","columnJsonPath":"$[?(@.protocol==\"ESRI:REST\")].urlObject.default","columnIcon":"eye","columnWidth":"3"} |
+	{"columnName":"Organisme","columnIndex":"ownerOrgForResourceObject","columnJsonPath":"$.langfre","columnWidth":"2"}
+	' 
+filter="+isTemplate:n +isPublishedToAll:true -resourceType:service -resourceType:application" 
+fulltextfilter="mw_default_query"
+search_placeholder="Recherche libre"
+filterfield="th_high-value-dataset-category.default"
+filterfield_placeholder="Filtrer par catégorie HVD"
+size="15" 
+asortby="mw-gp-localIdentifier" 
+sorttype="desc"
+
+>
+</catalogue-results-table>
+</div>
+
+
+<script src="https://metawal.wallonie.be/geonetwork/catalog/lib/icho/runtime.esm.js"  type="module"></script>
+<script src="https://metawal.wallonie.be/geonetwork/catalog/lib/icho/polyfills.esm.js" type="module"></script>
+<script src="https://metawal.wallonie.be/geonetwork/catalog/lib/icho/main.esm.js" type="module"></script>
+
+
+ </body>
+</html>
 ```
 <br>   
 
