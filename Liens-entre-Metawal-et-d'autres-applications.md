@@ -56,3 +56,6 @@ Utilisation prévue des webcomposants v5 pour la page Mapstore
 
 # 12. Moissonnages effectués par Metawal
 * IGN
+
+# catalogue de WOM
+POur le moment interroge le CSW - passage éventuel à l'API
