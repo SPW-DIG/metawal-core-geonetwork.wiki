@@ -14,3 +14,7 @@
 * Swagger, mais est uniquement disponible sur le point d'accès srv : https://metawal.wallonie.be/geonetwork/doc/api/index.html#/search/search
 
 * Postman en ligne : https://web.postman.co/
+
+# Json path
+
+* Pour trouver le chemin vers les bonnes infos dans un JSON https://jsonpath.com/
