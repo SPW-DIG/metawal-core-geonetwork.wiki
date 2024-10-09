@@ -24,10 +24,21 @@ Le Géoportail consomme en direct Metawal
 Le Géoportail consomme en direct Metawal
 Utilisation prévue des webcomposants v5 pour la page Mapstore
 
+
+## Page webservices
+Suite à la disparition des fiches de services dans le catalogue du GP, une page basée sur les webcomposant est créée (en cours)
+
 # 2. Intranet SPW
 
 
 # 3. Portail DGARNE
+
+pour le moment en temp
+Webcomposant configuré sur metawal.test - https://metawal.test.wallonie.be/geonetwork/srv/api/pages/fre/PortailEnvi/content et intégré sur le portail environnement : https://environnement-temp.wallonie.be/home/gestion-environnementale/donnees-environnementales/cartographie.html
+
+Intégration aussi d'un catalogue des applications - https://environnement-temp.wallonie.be/home/gestion-environnementale/donnees-environnementales/inventaire-des-applications.html
+
+Des demandes ont été faites pour exploiter l'API GN mais statut incertain pour le moment.
 
 
 # 4. Portail INSPIRE
@@ -57,5 +68,6 @@ Utilisation prévue des webcomposants v5 pour la page Mapstore
 # 12. Moissonnages effectués par Metawal
 * IGN
 
-# catalogue de WOM
-POur le moment interroge le CSW - passage éventuel à l'API
+# 13. Catalogue de WOM
+En développement : le module mini-catalogue va interroger directement MW et ne plus passer par le GP.
+Pour le moment un connecteur CSW a été développé - Un connecteur API GN est en cours de développement
