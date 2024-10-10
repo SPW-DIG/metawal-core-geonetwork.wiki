@@ -75,7 +75,34 @@ fields='
     {"columnName":"Note","columnIndex":"supplementalInformationObject","columnJsonPath":"$.langfre","columnWidth":"3"}
 	'
 	filter="+(resourceType:dataset or resourceType:series)" 
+	filterfield="th_Themes_geoportail_wallon_hierarchy.default"
+<link href="https://metawal.wallonie.be/geonetwork/catalog/lib/icho/styles.css" rel="stylesheet" />
+<link href="https://metawal.wallonie.be/geonetwork/catalog/lib/icho/main.css" rel="stylesheet" />
+<div style="margin: 2.5em">
+<p>&nbsp;</p>
+<catalogue-results-table catalogueurl="https://metawal.wallonie.be/geonetwork/geoportailwal" 
+fields='
+    {"columnName":"Nom du service","columnIndex":"resourceTitleObject","columnJsonPath":"$.langfre","columnWidth":"3"} |
+    {"columnName":"Protocole","columnIndex":"linkProtocol","columnJsonPath":"$[0]","columnWidth":"1"} |
+    {"columnName":"Accès et infos","columnIndex":"linkUrl","columnJsonPath":"","columnWidth":"5"} |
+    {"columnName":"Données servies","columnIndex":"recordLink","columnJsonPath":"$[*].title","columnWidth":"5"}
+	'
+	filter="+(resourceType:service)" 
 	filterfield="th_Themes_geoportail_wallon_hierarchy.default" 
+fulltextfilter="mw_default_query"
+	size="20" 
+	sortby="linkUrl" 
+	sorttype="asc" 
+	togglebuttonstyle='{"bg":"rgb(104 169 191)", "bg_active":"rgb(104 169 191)","text_color":"grey","text_color_active":"black"}' 
+	togglefilterfield="linkProtocol" 
+	toggleismultiselect="true" 
+	togglelabel='{"label": "ESRI REST", "value": "ESRI:REST"} | {"label": "OGC WMS", "value": "OGC:WMS"} | {"label": "OGC WMTS", "value": "OGC:WMTS"} | {"label": "Atom feed", "value": "atom:feed"} | {"label": "OGC WFS", "value": "OGC:WFS"} | {"label": "OGC WCS", "value": "OGC:WCS"} |  {"label": "OGC CSW", "value": "OGC:CSW"}'
+	> 
+<script src="https://metawal.wallonie.be/geonetwork/catalog/lib/icho/runtime.esm.js"  type="module"></script>
+<script src="https://metawal.wallonie.be/geonetwork/catalog/lib/icho/polyfills.esm.js" type="module"></script>
+<script src="https://metawal.wallonie.be/geonetwork/catalog/lib/icho/main.esm.js" type="module"></script>
+</catalogue-results-table>
+</div>
 	size="25" sortby="mw-gp-localIdentifier" 
 	sorttype="asc" 
 	togglebuttonstyle='{"bg":"rgb(204 0 0)", "bg_active":"rgb(204 0 0)","text_color":"rgb(200 200 200)","text_color_active":"white"}' 
