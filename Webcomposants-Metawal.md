@@ -360,6 +360,7 @@ fields='
 	'
 	filter="+(resourceType:service)" 
 	filterfield="th_Themes_geoportail_wallon_hierarchy.default" 
+fulltextfilter="mw_default_query"
 	size="20" 
 	sortby="linkUrl" 
 	sorttype="asc" 
