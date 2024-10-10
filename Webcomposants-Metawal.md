@@ -99,12 +99,12 @@ https://intranet.spw.wallonie.be/accueil-geomatique/webgis.html
 Liste des applications WebGIS accessibles en interne au SPW, sous forme de 'cards'
 
 ```html
-<link href="https://metawal4.test.wallonie.be/geonetwork/catalog/lib/icho/styles.css" rel="stylesheet" />
-<link href="https://metawal4.test.wallonie.be/geonetwork/catalog/lib/icho/main.css" rel="stylesheet" />
+<link href="https://metawal.wallonie.be/geonetwork/catalog/lib/icho/styles.css" rel="stylesheet" />
+<link href="https://metawal.wallonie.be/geonetwork/catalog/lib/icho/main.css" rel="stylesheet" />
 
 <div style="margin: 2.5em">
 <catalogue-results-card 
-catalogueurl="https://metawal4.test.wallonie.be/geonetwork/mapstore-intranet" 
+catalogueurl="https://metawal.wallonie.be/geonetwork/mapstore-intranet" 
 fields='{
 	"imageIndex": "overview", "imageJsonPath":"$[0].url",
 	"titleIndex": "resourceTitleObject", "titleJsonPath":"$.default", "titleSize":"h4",
