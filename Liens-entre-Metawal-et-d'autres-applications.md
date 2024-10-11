@@ -54,7 +54,8 @@ Des demandes ont été faites pour exploiter l'API GN mais statut incertain pour
 
 
 # 8. Data extractor
-
+Connexion via API pour récupérer notamment les CAU.
+Actuellement, la connexion API n'est pas dispo depuis le FME server, donc un workaround est mis en place via CSW
 
 # 9. Data Loader
 
@@ -71,3 +72,6 @@ Des demandes ont été faites pour exploiter l'API GN mais statut incertain pour
 # 13. Catalogue de WOM
 En développement : le module mini-catalogue va interroger directement MW et ne plus passer par le GP.
 Pour le moment un connecteur CSW a été développé - Un connecteur API GN est en cours de développement
+
+#14. Import fiches métadonnées ESRI
+FBE importe des métadonnées XML 19139 dans ESRI
