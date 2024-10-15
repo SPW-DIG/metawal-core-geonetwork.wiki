@@ -75,3 +75,6 @@ Pour le moment un connecteur CSW a été développé - Un connecteur API GN est 
 
 #14. Import fiches métadonnées ESRI
 FBE importe des métadonnées XML 19139 dans ESRI
+
+#15. CS Geo - Mappping des services et de leur id
+Le CS Geo fait tourner quotidiennement une routine pour vérifier que chaque service ESRI REST dispose bien de sa fiche de métadonnée
