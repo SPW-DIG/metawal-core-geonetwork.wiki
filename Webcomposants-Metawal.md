@@ -304,6 +304,8 @@ sorttype="asc"
 ```
 <br>   
 
+### 7b. Mapstore SPWARNE
+[Inventaire des applications - L'Environnement en Wallonie](https://environnement-temp.wallonie.be/home/gestion-environnementale/donnees-environnementales/inventaire-des-applications.html)
 
 ### 8. Liste des données HVD
 
