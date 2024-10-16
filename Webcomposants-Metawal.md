@@ -438,7 +438,12 @@ To do
 <br>  
 
 ### 7. Liste des données de la DGO3 pour le portail environnement
-To do
+
+[Inventaire des données et cartographie - L'Environnement en Wallonie](https://environnement-temp.wallonie.be/home/gestion-environnementale/donnees-environnementales/cartographie.html)
+<br>  
+
+### 7b. Mapstore SPWARNE
+[Inventaire des applications - L'Environnement en Wallonie](https://environnement-temp.wallonie.be/home/gestion-environnementale/donnees-environnementales/inventaire-des-applications.html)
 <br>  
 
 ### 8. Liste des données HVD
