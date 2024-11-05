@@ -334,7 +334,7 @@ fields='
     {"columnName":"Titre","columnIndex":"resourceTitleObject","columnJsonPath":"$.langfre","columnWidth":"3"} |
     {"columnName":"Type","columnIndex":"resourceType","columnJsonPath":"$[0]","columnIcon":{"series":"copy outline","dataset":"file outline"},"columnLabel":{"series":"blue","dataset":"teal"},"columnFormatter":"withouttext","columnWidth":"1"} |
     {"columnName":"Catégories HVD","columnIndex":"th_high-value-dataset-category","columnJsonPath":"$[*].default","columnWidth":"2"} |
-    {"columnName":"Législations","columnIndex":"th_high-value-dataset-applicable-legislation","columnJsonPath":"$[*].default","columnWidth":"1"} |
+    {"columnName":"Législations","columnIndex":"th_applicable-legislation","columnJsonPath":"$[*].default","columnWidth":"1"} |
     {"columnName":"Statut","columnIndex":"cl_status","columnJsonPath":"$[0].default","columnWidth":"1"}  |
     {"columnName":"Lien API","columnIndex":"link","columnJsonPath":"$[?(@.protocol==\"atom:feed\")].urlObject.default","columnIcon":"arrow alternate circle down","columnWidth":"3"} |
     {"columnName":"Lien API","columnIndex":"link","columnJsonPath":"$[?(@.protocol==\"OGC:WFS\")].urlObject.default","columnIcon":"arrow alternate circle down","columnWidth":"3"} |
@@ -462,7 +462,7 @@ Présente une liste des données HVD, leur statut de publication et les liens d'
           size="15"
           list-of-label="Aperçu,Titre,Type,Catégories HVD,Législations,Status,API,Organisme"
           list-of-field="overview[*],resourceTitleObject.default,resourceType[0],th_high-value-dataset-category[*],th_high-value-dataset-applicable-legislation[*],cl_status[0].default,link[?(@.protocol == 'OGC:WMS' || @.protocol == 'OGC:WFS' || @.protocol == 'ESRI:REST' || @.protocol == 'atom:feed')],ownerOrgForResource_tree"
-          list-of-filter="resourceType,th_high-value-dataset-category.default,th_high-value-dataset-applicable-legislation.default,cl_status.default,ownerOrgForResourceObject.default"
+          list-of-filter="resourceType,th_high-value-dataset-category.default,th_applicable-legislation.default,cl_status.default,ownerOrgForResourceObject.default"
           landing-page="https://geodata.wallonie.be/id/${uuid}"
           landing-page-link-on="resourceTitleObject.default"
           scroll-height="80vh"></gc-search-results-table-component>
