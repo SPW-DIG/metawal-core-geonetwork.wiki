@@ -57,6 +57,8 @@ Des demandes ont été faites pour exploiter l'API GN mais statut incertain pour
 Connexion via API pour récupérer notamment les CAU.
 Actuellement, la connexion API n'est pas dispo depuis le FME server, donc un workaround est mis en place via CSW
 
+Connexion au point d'accès [opendata](https://metawal.wallonie.be/geonetwork/opendata) pour définir si une donnée est en téléchargement libre
+
 # 9. Data Loader
 
 
