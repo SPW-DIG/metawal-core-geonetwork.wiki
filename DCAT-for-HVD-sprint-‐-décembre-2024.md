@@ -2,13 +2,13 @@
 En remote, le 17 décembre 2024
 
 # Objectif ?
-Avancer dans l'opérationnalisation du support HVD
+Avancer dans l'opérationnalisation du support HVD dans Metawal
 
 # Qui ?
-François Prunayre (titellus)
-Géry Nicolay (Spacebel)
-Marceau Louis (SPW)
-Vincent Bombaerts (SPW)
+* François Prunayre (titellus)
+* Géry Nicolay (Spacebel)
+* Marceau Louis (SPW)
+* Vincent Bombaerts (SPW)
 
 # Agenda/idées
 ## Contenu
