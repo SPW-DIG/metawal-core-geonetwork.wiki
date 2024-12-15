@@ -28,7 +28,7 @@ Avancer dans l'opérationnalisation du support HVD dans Metawal
 * Clarifier et simplifier les licences
 
 ## BOSA
-* Remarques BOSA
+* Analyse remarques BOSA
 * Vérifier qualité des fiches sur data.gov.be, notamment pour HVD mais aussi potentiels doublons avec données provenant d'ODWB
 * Clarifier flux pour données ouvertes non HVD (point d'accès différent ?)
 * Thèmes du portail data.gov.be --> ajouter aux fiches
