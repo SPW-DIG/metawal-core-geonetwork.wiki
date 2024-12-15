@@ -12,7 +12,7 @@ Avancer dans l'opérationnalisation du support HVD dans Metawal
 
 # Agenda/idées
 ## Contenu
-* Définir les obligations supplémentaires pour HVD par rapport à l'usage d'encodage classique
+* Identifier et documenter les obligations supplémentaires pour HVD par rapport à l'usage d'encodage classique
 * Avoir des fiches exemples pour la validation
 
 ## Validation DCAT-AP et DCAT-AP HVD
@@ -26,6 +26,13 @@ Avancer dans l'opérationnalisation du support HVD dans Metawal
 
 ## Licences open data
 * Clarifier et simplifier les licences
+
+## BOSA
+* Remarques BOSA
+* Vérifier qualité des fiches sur data.gov.be, notamment pour HVD mais aussi potentiels doublons avec données provenant d'ODWB
+* Clarifier flux pour données ouvertes non HVD (point d'accès différent ?)
+* Thèmes du portail data.gov.be --> ajouter aux fiches
+* Identifiant unique des organisations
 
 # Documentation
 * https://eur-lex.europa.eu/eli/reg_impl/2023/138/oj/
