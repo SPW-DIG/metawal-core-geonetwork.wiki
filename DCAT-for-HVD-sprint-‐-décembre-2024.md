@@ -1,5 +1,6 @@
 # Où & Quand ?
-En remote, le 17 décembre 2024
+* En remote, le 17 décembre 2024
+* Première réunion à 9h30 par Teams
 
 # Objectif ?
 Avancer dans l'opérationnalisation du support HVD dans Metawal
