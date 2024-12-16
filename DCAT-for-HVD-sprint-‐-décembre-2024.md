@@ -22,6 +22,9 @@
 * Schematron DCAT-AP
 * Si temps restant, vérifier mapping pour éléments non-obligatoires
 
+## Ressources en ligne
+* Mapper les différentes ressources en ligne Metawal avec les éléments de DCAT
+
 ## Liens de téléchargement
 * Travailler encodage automatique du PID ou de l’atom pour les données ouvertes avec priorité sur les HVD
 * Vérifier mapping vers éléments de type distribution (liens direct) vs service (API, webservices)
