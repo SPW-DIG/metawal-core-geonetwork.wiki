@@ -25,6 +25,9 @@
 ## Ressources en ligne
 * Mapper les différentes ressources en ligne Metawal avec les éléments de DCAT
 
+## Thésaurus / vocabulaires controlés
+* Identifier ceux qui doivent être encodés directement dans la fiche, ceux qui font l'objet d'un mapping depuis les valeurs équivalentes de l'ISO, ceux qui doivent être étendus
+
 ## Liens de téléchargement
 * Travailler encodage automatique du PID ou de l’atom pour les données ouvertes avec priorité sur les HVD
 * Vérifier mapping vers éléments de type distribution (liens direct) vs service (API, webservices)
