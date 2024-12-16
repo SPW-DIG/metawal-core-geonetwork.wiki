@@ -15,7 +15,7 @@
 # Agenda/idées
 ## Contenu
 * Identifier et documenter les obligations supplémentaires pour HVD par rapport à l'usage d'encodage classique
-* Avoir des fiches exemples pour la validation
+* Avoir des fiches exemples pour la validation, y compris des fiches portant sur les catalogues
 
 ## Validation DCAT-AP et DCAT-AP HVD
 * Vérifier règles de mapping pour éléments obligatoires
