@@ -19,7 +19,14 @@
 
 ## Validation DCAT-AP et DCAT-AP HVD
 * Vérifier règles de mapping pour éléments obligatoires - [Mapping DCAT-AP](https://walloniegov-my.sharepoint.com/:x:/r/personal/vincent_bombaerts_spw_wallonie_be/Documents/Metawal-VBO/mappings/Mapping_DCAT_AP.xlsx?d=w760c6d8a313749609d73f48072be482b&csf=1&web=1&e=Kd9QL5) - [Mapping DCAT-AP HVD](https://walloniegov-my.sharepoint.com/:x:/r/personal/vincent_bombaerts_spw_wallonie_be/Documents/Metawal-VBO/mappings/Mapping_DCAT_HVD.xlsx?d=w7bb50fed427f4dee86145a2f9dcb5069&csf=1&web=1&e=lw9Lvu)
-* Schematron DCAT-AP (FRançois) https://github.com/geonetwork/core-geonetwork/blob/main/schemas/iso19115-3.2018/src/main/plugin/iso19115-3.2018/schematron/schematron-rules-dcat-ap-hvd.sch#L240
+* Schematron DCAT-AP (François)
+  * cf. https://github.com/geonetwork/core-geonetwork/blob/main/schemas/iso19115-3.2018/src/main/plugin/iso19115-3.2018/schematron/schematron-rules-dcat-ap-hvd.sch
+  * DCAT AP HVD 
+    * (recommended) Add a domain specific legislation
+    * Specification can now be defined in a vocabulary (The default sample vocabulary contains INSPIRE technical guidelines and can be extended for non INSPIRE specifications)
+  * DCAT AP
+    * Validation of mandatory elements
+  
 * Si temps restant, vérifier mapping pour éléments non-obligatoires
 
 ## Ressources en ligne
