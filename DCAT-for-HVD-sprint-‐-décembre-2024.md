@@ -19,7 +19,7 @@
 
 ## Validation DCAT-AP et DCAT-AP HVD
 * Vérifier règles de mapping pour éléments obligatoires
-* Schematron DCAT-AP
+* Schematron DCAT-AP https://github.com/geonetwork/core-geonetwork/blob/main/schemas/iso19115-3.2018/src/main/plugin/iso19115-3.2018/schematron/schematron-rules-dcat-ap-hvd.sch#L240
 * Si temps restant, vérifier mapping pour éléments non-obligatoires
 
 ## Ressources en ligne
