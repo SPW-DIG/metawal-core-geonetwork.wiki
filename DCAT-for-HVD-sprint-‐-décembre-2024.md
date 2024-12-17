@@ -15,22 +15,22 @@
 # Agenda/idées
 ## Contenu
 * Identifier et documenter les obligations supplémentaires pour HVD par rapport à l'usage d'encodage classique
-* Avoir des fiches exemples pour la validation, y compris des fiches portant sur les catalogues
+* Avoir des fiches exemples pour la validation, y compris des fiches portant sur les catalogues 
 
 ## Validation DCAT-AP et DCAT-AP HVD
 * Vérifier règles de mapping pour éléments obligatoires - [Mapping DCAT-AP](https://walloniegov-my.sharepoint.com/:x:/r/personal/vincent_bombaerts_spw_wallonie_be/Documents/Metawal-VBO/mappings/Mapping_DCAT_AP.xlsx?d=w760c6d8a313749609d73f48072be482b&csf=1&web=1&e=Kd9QL5)
-* Schematron DCAT-AP https://github.com/geonetwork/core-geonetwork/blob/main/schemas/iso19115-3.2018/src/main/plugin/iso19115-3.2018/schematron/schematron-rules-dcat-ap-hvd.sch#L240
+* Schematron DCAT-AP (FRançois) https://github.com/geonetwork/core-geonetwork/blob/main/schemas/iso19115-3.2018/src/main/plugin/iso19115-3.2018/schematron/schematron-rules-dcat-ap-hvd.sch#L240
 * Si temps restant, vérifier mapping pour éléments non-obligatoires
 
 ## Ressources en ligne
-* Mapper les différentes ressources en ligne Metawal avec les éléments de DCAT
+* Mapper les différentes ressources en ligne Metawal avec les éléments de DCAT (Vincent)
 
 ## Thésaurus / vocabulaires controlés
 * Identifier les vocabulaire controlés du DCAT qui doivent être encodés directement dans la fiche, ceux qui font l'objet d'un mapping depuis les valeurs équivalentes de l'ISO, ceux de l'ISO qui doivent être étendus
 * Outil d'import de vocabulaires controlés depuis http://publications.europa.eu/ 
 
 ## Liens de téléchargement
-* Travailler encodage automatique du PID ou de l’atom pour les données ouvertes avec priorité sur les HVD
+* Travailler encodage automatique du PID ou de l’atom pour les données ouvertes avec priorité sur les HVD (Géry)
 * Vérifier mapping vers éléments de type distribution (liens direct) vs service (API, webservices)
 
 ## Licences open data
