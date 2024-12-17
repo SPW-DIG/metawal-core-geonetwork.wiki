@@ -18,7 +18,7 @@
 * Avoir des fiches exemples pour la validation, y compris des fiches portant sur les catalogues
 
 ## Validation DCAT-AP et DCAT-AP HVD
-* Vérifier règles de mapping pour éléments obligatoires
+* Vérifier règles de mapping pour éléments obligatoires - [Mapping DCAT-AP](https://walloniegov-my.sharepoint.com/:x:/r/personal/vincent_bombaerts_spw_wallonie_be/Documents/Metawal-VBO/mappings/Mapping_DCAT_AP.xlsx?d=w760c6d8a313749609d73f48072be482b&csf=1&web=1&e=Kd9QL5)
 * Schematron DCAT-AP https://github.com/geonetwork/core-geonetwork/blob/main/schemas/iso19115-3.2018/src/main/plugin/iso19115-3.2018/schematron/schematron-rules-dcat-ap-hvd.sch#L240
 * Si temps restant, vérifier mapping pour éléments non-obligatoires
 
