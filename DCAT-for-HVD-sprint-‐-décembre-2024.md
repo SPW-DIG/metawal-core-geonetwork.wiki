@@ -26,6 +26,7 @@
     * Specification can now be defined in a vocabulary (The default sample vocabulary contains INSPIRE technical guidelines and can be extended for non INSPIRE specifications)
   * DCAT AP
     * Validation of mandatory elements
+  * https://github.com/geonetwork/core-geonetwork/pull/8571
   
 * Si temps restant, vérifier mapping pour éléments non-obligatoires
 
