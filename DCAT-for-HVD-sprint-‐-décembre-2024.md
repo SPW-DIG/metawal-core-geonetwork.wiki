@@ -15,7 +15,7 @@
 # Agenda/idées
 ## Contenu
 * Identifier et documenter les obligations supplémentaires pour HVD par rapport à l'usage d'encodage classique
-* Avoir des fiches exemples pour la validation, y compris des fiches portant sur les catalogues 
+* Avoir des fiches exemples pour la validation, y compris des fiches portant sur les catalogues (Marceau) - [Fiches test](https://metawal.test.wallonie.be/geonetwork/srv/fre/catalog.edit#/board?sortBy=changeDate&sortOrder=desc&isTemplate=%5B%22y%22,%22n%22%5D&draft=%5B%22n%22,%22e%22%5D&resultType=manager&from=1&to=30&languageStrategy=searchInThatLanguage:fre&query_string=%7B%22groupPublishedId%22:%7B%2214690%22:true%7D%7D)
 
 ## Validation DCAT-AP et DCAT-AP HVD
 * Vérifier règles de mapping pour éléments obligatoires - [Mapping DCAT-AP](https://walloniegov-my.sharepoint.com/:x:/r/personal/vincent_bombaerts_spw_wallonie_be/Documents/Metawal-VBO/mappings/Mapping_DCAT_AP.xlsx?d=w760c6d8a313749609d73f48072be482b&csf=1&web=1&e=Kd9QL5) - [Mapping DCAT-AP HVD](https://walloniegov-my.sharepoint.com/:x:/r/personal/vincent_bombaerts_spw_wallonie_be/Documents/Metawal-VBO/mappings/Mapping_DCAT_HVD.xlsx?d=w7bb50fed427f4dee86145a2f9dcb5069&csf=1&web=1&e=lw9Lvu)
@@ -30,7 +30,7 @@
 * Outil d'import de vocabulaires controlés depuis http://publications.europa.eu/ 
 
 ## Liens de téléchargement
-* Travailler encodage automatique du PID ou de l’atom pour les données ouvertes avec priorité sur les HVD (Géry)
+* Travailler encodage automatique du PID ou de l’atom pour les données ouvertes avec priorité sur les HVD (Géry) - https://github.com/SPW-DIG/metawal-core-geonetwork/issues/647
 * Vérifier mapping vers éléments de type distribution (liens direct) vs service (API, webservices)
 
 ## Licences open data
