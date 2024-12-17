@@ -38,6 +38,7 @@
 
 ## Liens de téléchargement
 * Travailler encodage automatique du PID ou de l’atom pour les données ouvertes avec priorité sur les HVD (Géry) - https://github.com/SPW-DIG/metawal-core-geonetwork/issues/647
+  * Tester l'usage du mimefiletype https://github.com/geonetwork/core-geonetwork/pull/6411
 * Vérifier mapping vers éléments de type distribution (liens direct) vs service (API, webservices)
 
 ## Licences open data
