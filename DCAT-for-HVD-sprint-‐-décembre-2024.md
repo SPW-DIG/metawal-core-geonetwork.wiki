@@ -54,6 +54,7 @@
 * Identifiant unique des organisations
 
 # Documentation
-* https://eur-lex.europa.eu/eli/reg_impl/2023/138/oj/
-* https://semiceu.github.io/DCAT-AP/releases/3.0.0/
-* https://semiceu.github.io/DCAT-AP/releases/2.2.0-hvd/ et notamment https://semiceu.github.io/DCAT-AP/releases/2.2.0-hvd/#mapping-the-hvd-ir-to-dcat-ap
+* HVD regulation - https://eur-lex.europa.eu/eli/reg_impl/2023/138/oj/
+* DCAT-AP 3.0.0 spec - https://semiceu.github.io/DCAT-AP/releases/3.0.0/
+* DCAT-AP for HVD spec - https://semiceu.github.io/DCAT-AP/releases/2.2.0-hvd/ et notamment https://semiceu.github.io/DCAT-AP/releases/2.2.0-hvd/#mapping-the-hvd-ir-to-dcat-ap
+* Reporting Guidelines for HVD - https://dataeuropa.gitlab.io/data-provider-manual/hvd/Reporting_guidelines_for_HVDs/
