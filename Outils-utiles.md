@@ -18,3 +18,7 @@
 # Json path
 
 * Pour trouver le chemin vers les bonnes infos dans un JSON https://jsonpath.com/
+
+# Xpath tester
+
+*https://www.freeformatter.com/xpath-tester.html
