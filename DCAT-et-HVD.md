@@ -87,3 +87,4 @@ HVD demande les distributions suivantes, qui sont encodées comme online ressour
 * DCAT-AP for HVD spec - https://semiceu.github.io/DCAT-AP/releases/2.2.0-hvd/ et notamment https://semiceu.github.io/DCAT-AP/releases/2.2.0-hvd/#mapping-the-hvd-ir-to-dcat-ap
 * Reporting Guidelines for HVD - https://dataeuropa.gitlab.io/data-provider-manual/hvd/Reporting_guidelines_for_HVDs/
 * Metadata quality Dashboard - https://data.europa.eu/mqa/?locale=en
+* DCAT-AP SHACL online validator - https://data.europa.eu/mqa/shacl-validator-ui/
