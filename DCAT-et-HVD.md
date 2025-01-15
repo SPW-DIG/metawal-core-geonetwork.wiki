@@ -69,7 +69,8 @@ HVD demande les distributions suivantes, qui sont encodées comme online ressour
 
 
 # Ressources
-* DCAT for HVD sprint ‐ décembre 2024 --> https://github.com/SPW-DIG/metawal-core-geonetwork/wiki/DCAT-for-HVD-sprint-%E2%80%90-d%C3%A9cembre-2024
+* [DCAT for HVD sprint ‐ décembre 2024](https://github.com/SPW-DIG/metawal-core-geonetwork/wiki/DCAT-for-HVD-sprint-%E2%80%90-d%C3%A9cembre-2024)
+* [Versions de DCAT dans Metawal transformation ISO --> DCAT](https://github.com/SPW-DIG/metawal-core-geonetwork/wiki/DCAT)
 * [Mapping DCAT-AP](https://walloniegov-my.sharepoint.com/:x:/r/personal/vincent_bombaerts_spw_wallonie_be/Documents/Metawal-VBO/mappings/Mapping_DCAT_AP.xlsx?d=w760c6d8a313749609d73f48072be482b&csf=1&web=1&e=Kd9QL5)
 * [Mapping DCAT-AP HVD](https://walloniegov-my.sharepoint.com/:x:/r/personal/vincent_bombaerts_spw_wallonie_be/Documents/Metawal-VBO/mappings/Mapping_DCAT_HVD.xlsx?d=w7bb50fed427f4dee86145a2f9dcb5069&csf=1&web=1&e=lw9Lvu)
 * Schematron DCAT-AP
