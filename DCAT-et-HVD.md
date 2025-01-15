@@ -67,6 +67,8 @@ HVD demande les distributions suivantes, qui sont encodées comme online ressour
 * Voir possibilités de batch
 * Validation avec schematron
 
+# Déploiements
+- mise en prod effective v1 pour le 29-31 janvier 
 
 # Ressources
 * [Fiches test](https://metawal.test.wallonie.be/geonetwork/srv/fre/catalog.edit#/board?sortBy=changeDate&sortOrder=desc&isTemplate=%5B%22y%22,%22n%22%5D&draft=%5B%22n%22,%22e%22%5D&resultType=manager&from=1&to=30&languageStrategy=searchInThatLanguage:fre&query_string=%7B%22groupPublishedId%22:%7B%2214690%22:true%7D%7D)
