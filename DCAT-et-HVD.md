@@ -81,7 +81,7 @@ HVD demande les distributions suivantes, qui sont encodées comme online ressour
 * [Mapping DCAT-AP HVD](https://walloniegov-my.sharepoint.com/:x:/r/personal/vincent_bombaerts_spw_wallonie_be/Documents/Metawal-VBO/mappings/Mapping_DCAT_HVD.xlsx?d=w7bb50fed427f4dee86145a2f9dcb5069&csf=1&web=1&e=lw9Lvu)
 * Schematron DCAT-AP
 * [Schematron DCAT-AP HVD](https://github.com/geonetwork/core-geonetwork/blob/main/schemas/iso19115-3.2018/src/main/plugin/iso19115-3.2018/schematron/schematron-rules-dcat-ap-hvd.sch)
-* Validateur - https://www.itb.ec.europa.eu/shacl/dcat-ap/upload
+* **Validateur **- https://www.itb.ec.europa.eu/shacl/dcat-ap/upload
 * Metadata quality Dashboard - https://data.europa.eu/mqa/?locale=en
 
 # Documentation
