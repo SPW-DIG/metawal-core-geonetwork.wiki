@@ -38,7 +38,7 @@ HVD demande les distributions suivantes, qui sont encodées comme online ressour
 * --> besoin d'encoder une page html lisible humain (page sur laquelle apparaissent les packages à télécharger ou page qui explique que ce n'est pas open et indique la procédure de téléchargement). 
 * Option idéale : encodage de la page PID de téléchargement si existante. Actuellement la page PID de téléchargement ne fonctionne que pour les données tagguées open (qui remontent dans le flux opendat --> à prendre en compte qud on vérifie si elle est fonctionnelle). Une action sera faite côté DE pour la rendre disponible dans tous les cas. Si open --> affiche les liens de téléchargement. Sinon --> redirige vers page de téléchargement du GP.  
 * Si PID pas existant et qu'il existe un atom qui donne une sortie html. Encoder l'atom comme page de téléchargement HR
-* [Codage des liens de téléchargement direct](https://github.com/SPW-DIG/metawal-core-geonetwork/issues/951)
+* Correctif pour le codage des liens de téléchargement direct --> https://github.com/SPW-DIG/metawal-core-geonetwork/issues/951
 ## Lien API
 ### OGC API Feature pour le Géo
 * Fiche de service : Créer une fiche de service type avec tous les éléments demandés par DCAT/HVD
