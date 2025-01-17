@@ -53,7 +53,7 @@ HVD demande les distributions suivantes, qui sont encodées comme online ressour
 * Vérifier traduction sur base du mapping au minimum pour les éléments M et R + ceux qu'on trouve importants (Attention. Mapping basé sur DCAT-AP 3 --> voir si implication !) 
 * Schematron pour ces éléments 
 * Intégration remarques BOSA
-* Notion de série différente entre DCAT et Metawal. On fait quoi ?
+* Notion de série différente entre DCAT et Metawal. On fait quoi ? - https://semiceu.github.io/DCAT-AP/releases/3.0.0/#usage-guide-on-dataset-series
 
 
 # 6. Point d'accès et remontée vers portail européen 
