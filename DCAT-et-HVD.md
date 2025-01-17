@@ -50,11 +50,12 @@ HVD demande les distributions suivantes, qui sont encodées comme online ressour
  
 
 # 5. Traduction ISO --> DCAT
-* Vérifier traduction sur base du mapping au minimum pour les éléments M et R + ceux qu'on trouve importants (Attention. Mapping basé sur DCAT-AP 3 --> voir si implication !) 
-* Schematron pour ces éléments 
+* Mapping des éléments entre ISO et DCAT
+* Définir les éléments importants (éléments obligatoires, recommandés, optionnels). Basé sur la spec DCAT https://semiceu.github.io/DCAT-AP/releases/3.0.0/#quick-reference et sur le metadata quality assessment https://data.europa.eu/mqa/methodology?locale=en#inline-nav-6
+* Schematron pour les éléments importants
+* routines de conversions + validation sur fiches exemples
 * Intégration remarques BOSA
 * Notion de série différente entre DCAT et Metawal. On fait quoi ? - https://semiceu.github.io/DCAT-AP/releases/3.0.0/#usage-guide-on-dataset-series
-
 
 # 6. Point d'accès et remontée vers portail européen 
 * --> via https://metawal.wallonie.be/geonetwork/hvd/fre/csw visisble sur  https://metawal.wallonie.be/geonetwork/hvd  - condition +th_high-value-dataset-category.link:*
