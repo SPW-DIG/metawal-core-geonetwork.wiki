@@ -50,8 +50,8 @@ HVD demande les distributions suivantes, qui sont encodées comme online ressour
  
 
 # 5. Traduction ISO --> DCAT
-* Mapping des éléments entre ISO et DCAT
-* Définir les éléments importants (éléments obligatoires, recommandés, optionnels). Basé sur la spec DCAT https://semiceu.github.io/DCAT-AP/releases/3.0.0/#quick-reference et sur le metadata quality assessment https://data.europa.eu/mqa/methodology?locale=en#inline-nav-6
+* Mapping des éléments entre ISO et DCAT - https://github.com/SPW-DIG/metawal-core-geonetwork/issues/952
+- [x] Définir les éléments importants (éléments obligatoires, recommandés, optionnels). Basé sur la spec DCAT https://semiceu.github.io/DCAT-AP/releases/3.0.0/#quick-reference et sur le metadata quality assessment https://data.europa.eu/mqa/methodology?locale=en#inline-nav-6
 * Schematron pour les éléments importants
 * routines de conversions + validation sur fiches exemples
 * Intégration remarques BOSA
