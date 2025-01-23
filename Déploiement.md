@@ -5,7 +5,7 @@ Tableau des versions de Metawal actuellement déployées par environnement.
 | ------ | ------ |
 | 🔴 PROD  | 4.4.x-27 |
 | 🟠 VALID | 4.4.x-27 |
-| 🟡 TEST  | 4.4.x-33 |
+| 🟡 TEST  | 4.4.x-34 |
 
 # Déliverables
 Lien vers le répertoire: https://spacebel-my.sharepoint.com/:f:/g/personal/gery_nicolay_spacebel_be/EislFewiSwtBrpnpgSBya_4B2j_gg2Vks2Aplfpx_XG57w?e=PesNJM
