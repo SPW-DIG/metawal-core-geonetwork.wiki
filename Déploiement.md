@@ -3,8 +3,8 @@ Tableau des versions de Metawal actuellement déployées par environnement.
 
 | Environnement| Version | Commit |
 | ------ | ------ | ------ |
-| 🔴 PROD  | 4.4.x-27 ||
-| 🟠 VALID | 4.4.x-27 ||
+| 🔴 PROD  | 4.4.x-40 ||
+| 🟠 VALID | 4.4.x-40 ||
 | 🟡 TEST  | 4.4.x-42 |https://github.com/SPW-DIG/metawal-core-geonetwork/commit/30cc7373f53c0a77b96b6c926e4872e23f17995d |
 
 # Déliverables
