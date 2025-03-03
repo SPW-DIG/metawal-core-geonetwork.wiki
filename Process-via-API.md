@@ -29,6 +29,15 @@ The XSRF-TKEN should be provided in the following Header:
 
 # Passage en CC-BY 4.0
 
+**Process**: mw-constraints-ccby
+
+**CURL**:
+curl  --request POST 'https://metawal.test.wallonie.be/geonetwork/srv/api/processes/mw-constraints-ccby?uuids={{UUID}}&updateDateStamp=true&index=true' \
+--header 'Content-Type: application/json;charset=UTF-8' \
+--header 'X-XSRF-TOKEN: {{XSRF-TOKEN}}' \
+--header 'Accept: application/json' \
+--data ''
+
 # Mise à jour de la citation quand la donnée est mise à jour
 
 # Création des liens de téléchargement direct des données à partir de l'atom feed
