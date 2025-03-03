@@ -34,6 +34,13 @@ The XSRF-TKEN should be provided in the following Header:
 # Création des liens de téléchargement direct des données à partir de l'atom feed
 **Process**: add-online-resource-from-atom
 
+**CURL**:
+curl --request POST 'https://metawal.test.wallonie.be/geonetwork/srv/api/processes/add-online-resource-from-atom?uuids={{UUID}}&updateDateStamp=true&index=true' \
+--header 'Content-Type: application/json;charset=UTF-8' \
+--header 'X-XSRF-TOKEN: {{XSRF-TOKEN}}' \
+--header 'Accept: application/json' \
+--data ''
+
 # Mise à jour des liens de téléchargement direct lors de la mise à jour d'un atom feed
 **Process**: add-online-resource-from-atom
 
