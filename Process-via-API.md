@@ -6,17 +6,24 @@
 
 ## Authentication request
 
+An authentication request is need in order to retrieve the XSRF-TOKEN from the cookie and cache it for later requests.
+
 **POSTMAN**
 
 ![image](https://github.com/user-attachments/assets/37a9cae3-6179-4cf7-ad8e-4d4d566ff545)
 
 **CURL**
 
-curl --location 'https://metawal.test.wallonie.be/geonetwork/srv/api/me' \
---header 'Accept: application/json' \
---header 'Authorization: Basic *******' \
+rm -f /tmp/cookie;
+curl -s -c /tmp/cookie -o /dev/null \
+  -X GET \
+  -H "Accept: application/json" \
+  "$CATALOG/srv/api/me";
+TOKEN=`grep XSRF-TOKEN /tmp/cookie | cut -f 7`;
 
 ## Required Header
+
+The XSRF-TKEN should be provided in the following Header:
 
 * X-XSRF-TOKEN
 
