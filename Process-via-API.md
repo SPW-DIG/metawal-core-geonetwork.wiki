@@ -14,7 +14,7 @@
 
 curl --location 'https://metawal.test.wallonie.be/geonetwork/srv/api/me' \
 --header 'Accept: application/json' \
---header 'Authorization: Basic U1BCVElUOnRnVGR6dTg=' \
+--header 'Authorization: Basic *******' \
 
 ## Required Header
 
