@@ -2,6 +2,11 @@
 
 ![image](https://github.com/user-attachments/assets/a4cf9936-67f0-41a4-8a76-aed955a6f931)
 
+# POSTMAN Collection
+
+Collection: 
+[Processing.postman_collection.json](https://github.com/user-attachments/files/19110205/Processing.postman_collection.json)
+
 # Prerequisites
 
 ## Authentication request
@@ -9,9 +14,6 @@
 An authentication request is need in order to retrieve the XSRF-TOKEN from the cookie and cache it for later requests.
 
 **POSTMAN**
-
-Collection: 
-[Processing.postman_collection.json](https://github.com/user-attachments/files/19110205/Processing.postman_collection.json)
 
 
 ![image](https://github.com/user-attachments/assets/37a9cae3-6179-4cf7-ad8e-4d4d566ff545)
