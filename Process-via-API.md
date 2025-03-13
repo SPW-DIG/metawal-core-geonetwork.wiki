@@ -20,12 +20,15 @@ An authentication request is need in order to retrieve the XSRF-TOKEN from the c
 
 **CURL**
 
+```sh
 rm -f /tmp/cookie;
 curl -s -c /tmp/cookie -o /dev/null \
   -X GET \
   -H "Accept: application/json" \
   "$CATALOG/srv/api/me";
 TOKEN=`grep XSRF-TOKEN /tmp/cookie | cut -f 7`;
+```
+
 
 ## Required Header
 
