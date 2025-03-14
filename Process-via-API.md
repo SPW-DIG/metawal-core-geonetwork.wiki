@@ -40,6 +40,7 @@ The XSRF-TKEN should be provided in the following Header:
 
 **Process**: mw-constraints-ccby
 
+
 **CURL**:
 
 ```sh
@@ -55,6 +56,11 @@ curl  --request POST 'https://metawal.test.wallonie.be/geonetwork/srv/api/proces
 
 **Process**: mw-constraints-ccby
 
+parameters:
+* UUID: dataset identifier
+* ATOM-URL: atom feed url.
+
+
 **CURL**:
 
 ```sh
@@ -69,10 +75,14 @@ curl  --request POST 'https://metawal.test.wallonie.be/geonetwork/srv/api/proces
 # Création des liens de téléchargement direct des données à partir de l'atom feed
 **Process**: add-online-resource-from-atom
 
+parameters:
+* UUID: dataset identifier
+* ATOM-URL: atom feed url.
+
 **CURL**:
 
 ```sh
-curl --request POST 'https://metawal.test.wallonie.be/geonetwork/srv/api/processes/add-online-resource-from-atom?uuids={{UUID}}&updateDateStamp=true&index=true' \
+curl --request POST 'https://metawal.test.wallonie.be/geonetwork/srv/api/processes/add-online-resource-from-atom?uuids={{UUID}}&atomfeedUrl={{ATOM-URL}}&updateDateStamp=true&index=true' \
 --header 'Content-Type: application/json;charset=UTF-8' \
 --header 'X-XSRF-TOKEN: {{XSRF-TOKEN}}' \
 --header 'Accept: application/json' \
@@ -82,6 +92,10 @@ curl --request POST 'https://metawal.test.wallonie.be/geonetwork/srv/api/process
 
 # Mise à jour des liens de téléchargement direct lors de la mise à jour d'un atom feed
 **Process**: add-online-resource-from-atom
+
+parameters:
+* UUID: dataset identifier
+* ATOM-URL: atom feed url.
 
 **CURL**:
 
