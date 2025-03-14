@@ -40,6 +40,8 @@ The XSRF-TKEN should be provided in the following Header:
 
 **Process**: mw-constraints-ccby
 
+parameters:
+* UUID: dataset identifier
 
 **CURL**:
 
@@ -58,7 +60,6 @@ curl  --request POST 'https://metawal.test.wallonie.be/geonetwork/srv/api/proces
 
 parameters:
 * UUID: dataset identifier
-* ATOM-URL: atom feed url.
 
 
 **CURL**:
@@ -100,7 +101,7 @@ parameters:
 **CURL**:
 
 ```sh
-curl --request POST 'https://metawal.test.wallonie.be/geonetwork/srv/api/processes/add-online-resource-from-atom?uuids={{UUID}}&updateDateStamp=true&index=true' \
+curl --request POST 'https://metawal.test.wallonie.be/geonetwork/srv/api/processes/add-online-resource-from-atom?uuids={{UUID}}&atomfeedUrl={{ATOM-URL}}&updateDateStamp=true&index=true' \
 --header 'Content-Type: application/json;charset=UTF-8' \
 --header 'X-XSRF-TOKEN: {{XSRF-TOKEN}}' \
 --header 'Accept: application/json' \
