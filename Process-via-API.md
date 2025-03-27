@@ -57,7 +57,7 @@ curl  --request POST 'https://metawal.test.wallonie.be/geonetwork/srv/api/proces
 
 # Mise à jour de la citation quand la donnée est mise à jour
 
-**Process**: mw-constraints-ccby
+**Process**: mw-update-ccby
 
 parameters:
 * UUID: dataset identifier
