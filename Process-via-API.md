@@ -37,6 +37,16 @@ The XSRF-TKEN should be provided in the following Header:
 
 * X-XSRF-TOKEN
 
+## Define POSTMAN Environment
+
+When using POSTMAN, connection properties shall be defined in the Environment panel:
+* endpoint: metawal url (example: https://metawal.test.wallonie.be
+* XSRF-TOKEN: leave empty
+* catalog_user: username
+* catalog_pass: password
+
+![image](https://github.com/user-attachments/assets/e6289277-9182-462c-8b8c-f5fb0910559c)
+
 # Passage en CC-BY 4.0
 
 **Process**: mw-constraints-ccby
