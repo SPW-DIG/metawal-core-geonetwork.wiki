@@ -66,7 +66,7 @@ parameters:
 **CURL**:
 
 ```sh
-curl  --request POST 'https://metawal.test.wallonie.be/geonetwork/srv/api/processes/mw-constraints-ccby?uuids={{UUID}}&updateDateStamp=true&index=true' \
+curl  --request POST 'https://metawal.test.wallonie.be/geonetwork/srv/api/processes/mw-update-ccby?uuids={{UUID}}&updateDateStamp=true&index=true' \
 --header 'Content-Type: application/json;charset=UTF-8' \
 --header 'X-XSRF-TOKEN: {{XSRF-TOKEN}}' \
 --header 'Accept: application/json' \
