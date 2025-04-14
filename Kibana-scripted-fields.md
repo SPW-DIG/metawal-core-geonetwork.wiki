@@ -1,5 +1,6 @@
 # Recueil de scripted/runtime fields pour création des tableaux de bord
 
+L'idée est de pouvoir créer des champs dérivés à partir des informations stockées dans l'index (sans avoir à modifier l'indexation).
 
 ## Type de champs 
 
