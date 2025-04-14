@@ -63,13 +63,18 @@ PUT mw-records/_mappings
 
 Le language de script est `painless` https://www.elastic.co/guide/en/elasticsearch/painless/current/painless-guide.html
 
+Pour accèder aux champs du document, 2 méthodes :
 
+* `doc['resourceIdentifier.code']`
+* `params._source.resourceIdentifier.code`
+
+`doc` est plus rapide, `params._source` parse le JSON et permet un accès complet à l'objet.
 
 ## Use cases
 
 ### sc_localIdentifier
 
-Exemple de scripted field retournant l'identifiant de la resource ne contenant pas de `-`:
+Exemple de scripted field retournant l'identifiant de la resource ne contenant pas de `-` :
 
 
 ```js
