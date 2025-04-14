@@ -4,14 +4,14 @@
 ## Principe 
 
 
-On distinguera scripted and runtime field.
+On distinguera runtime et scripted fields.
 
 * Runtime field (cf. https://www.elastic.co/guide/en/elasticsearch/reference/current/runtime.html)
 * Scripted fields sont évalués
- * dans une requête https://www.elastic.co/guide/en/elasticsearch/reference/current/query-dsl-script-query.html
- * après la recherche, pour ajouter des champs calculés https://www.elastic.co/guide/en/elasticsearch/reference/current/search-fields.html#script-fields
+  * dans une requête https://www.elastic.co/guide/en/elasticsearch/reference/current/query-dsl-script-query.html
+  * après la recherche, pour ajouter des champs calculés https://www.elastic.co/guide/en/elasticsearch/reference/current/search-fields.html#script-fields
 
-Runtime fields semblent plus flexible et sont immédiatement utilisable pour les recherches, les aggrégations, les résultats.
+Runtime fields semblent plus flexible et sont immédiatement utilisables pour les recherches, les aggrégations, les résultats.
 
 Pour créer un runtime field, il est possible de l'ajouter au mapping de l'index via une opération de type `PUT`. eg. :
 
@@ -37,6 +37,14 @@ PUT mw-records/_mappings
   }
 }
 ```
+
+Ils sont alors visibles dans le mapping de l'index `http://localhost:9200/mw-records/_mapping` :
+
+![image](https://github.com/user-attachments/assets/9af7f7b8-13b7-481e-82f7-5b9eb2514e51)
+
+
+Un runtime field peut être mis à jour en relancant l'opération `PUT`. Si le field = `null`, il est supprimé. cf. https://www.elastic.co/guide/en/elasticsearch/reference/current/runtime-mapping-fields.html#runtime-updating-scripts
+
 
 Le language de script est `painless` https://www.elastic.co/guide/en/elasticsearch/painless/current/painless-guide.html
 
