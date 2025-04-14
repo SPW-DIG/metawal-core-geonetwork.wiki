@@ -57,7 +57,12 @@ PUT mw-records/_mappings
 }
 ```
 
+
+## Painless
+
 Le language de script est `painless` https://www.elastic.co/guide/en/elasticsearch/painless/current/painless-guide.html
+
+
 
 ## Use cases
 
