@@ -45,6 +45,14 @@ Ils sont alors visibles dans le mapping de l'index `http://localhost:9200/mw-rec
 
 Un runtime field peut être mis à jour en relancant l'opération `PUT`. Si le field = `null`, il est supprimé. cf. https://www.elastic.co/guide/en/elasticsearch/reference/current/runtime-mapping-fields.html#runtime-updating-scripts
 
+```js
+PUT mw-records/_mappings
+{
+  "runtime": {
+    "level1": null
+  }
+}
+```
 
 Le language de script est `painless` https://www.elastic.co/guide/en/elasticsearch/painless/current/painless-guide.html
 
