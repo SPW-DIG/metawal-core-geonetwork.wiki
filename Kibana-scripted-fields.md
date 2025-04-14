@@ -70,6 +70,8 @@ Pour accèder aux champs du document, 2 méthodes :
 
 `doc` est plus rapide, `params._source` parse le JSON et permet un accès complet à l'objet.
 
+Cf. https://www.elastic.co/guide/en/elasticsearch/painless/8.17/painless-runtime-fields-context.html
+
 ## Use cases
 
 ### sc_localIdentifier
