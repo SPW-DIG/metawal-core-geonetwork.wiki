@@ -1,7 +1,7 @@
 # Recueil de scripted/runtime fields pour création des tableaux de bord
 
 
-## Principe 
+## Type de champs 
 
 
 On distinguera runtime et scripted fields.
@@ -12,6 +12,9 @@ On distinguera runtime et scripted fields.
   * après la recherche, pour ajouter des champs calculés https://www.elastic.co/guide/en/elasticsearch/reference/current/search-fields.html#script-fields
 
 Runtime fields semblent plus flexible et sont immédiatement utilisables pour les recherches, les aggrégations, les résultats.
+
+
+## Gestion des runtime fields
 
 Pour créer un runtime field, il est possible de l'ajouter au mapping de l'index via une opération de type `PUT`. eg. :
 
