@@ -44,7 +44,7 @@ Des demandes ont été faites pour exploiter l'API GN mais statut incertain pour
 # 4. Portail INSPIRE
 
 
-# 5. Portail Open Data belge
+# 5. Portail Open Data belge + portail européen de données
 
 
 # 6. Portail open data wallon
