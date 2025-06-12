@@ -6,3 +6,26 @@ https://github.com/SPW-DIG/metawal-core-geonetwork/blob/metawal-4.4.x/schemas/is
 
 Emplacement des thésaurus
 https://github.com/SPW-DIG/metawal-core-geonetwork/tree/metawal-4.4.x/web/src/main/webapp/WEB-INF/data/config/codelist/external/thesauri/theme
+
+Facettes sur base de listes de valeurs
+`"test": {`
+    `"filters": {`
+      `"filters": {`
+        `"with_one_url": {`
+          `"query_string": {`
+            `"query": "+licenseObject.link:\"https://creativecommons.org/licenses/by/4.0/\""`
+          `}`
+        `},`
+        `"with_or": {`
+          `"query_string": {`
+            `"query": "+licenseObject.link:(\"http://inspire.ec.europa.eu/metadata-codelist/LimitationsOnPublicAccess/noLimitations\" OR \"https://creativecommons.org/licenses/by/4.0/\")"`
+          `}`
+        `},`
+        `"with_regex": {`
+          `"query_string": {`
+            `"query": "+licenseObject.link:/https:\\/\\/creativecommons.org.*/"`
+          `}`
+        `}`
+      `}`
+    `}`
+  `},`
