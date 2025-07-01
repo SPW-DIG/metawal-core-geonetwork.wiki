@@ -3,9 +3,9 @@ Tableau des versions de Metawal actuellement déployées par environnement.
 
 | Environnement| Version | Commit |
 | ------ | ------ | ------ |
-| 🔴 PROD  | 4.4.x-40 ||
-| 🟠 VALID | 4.4.x-40 ||
-| 🟡 TEST  | 4.4.7-0.2 | https://github.com/SPW-DIG/metawal-core-geonetwork/commit/286cbf30296de2d3adf2e634307ec393e7972735 |
+| 🔴 PROD  | 4.4.8-1.0 | https://github.com/SPW-DIG/metawal-core-geonetwork/commit/db8f1fb26dfc4b824018e346ea5e9e1676afc874 |
+| 🟠 VALID | 4.4.8-1.0 | https://github.com/SPW-DIG/metawal-core-geonetwork/commit/db8f1fb26dfc4b824018e346ea5e9e1676afc874 |
+| 🟡 TEST  | 4.4.8-1.0 | https://github.com/SPW-DIG/metawal-core-geonetwork/commit/db8f1fb26dfc4b824018e346ea5e9e1676afc874 |
 
 # Déliverables
 Lien vers le répertoire: https://spacebel-my.sharepoint.com/:f:/g/personal/gery_nicolay_spacebel_be/EislFewiSwtBrpnpgSBya_4B2j_gg2Vks2Aplfpx_XG57w?e=PesNJM
