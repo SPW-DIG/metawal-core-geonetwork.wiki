@@ -551,8 +551,8 @@ Il y a deux webcomposants : 1 en fre et 1 en dut. Chacun renvoie vers le portail
   landing-page-link-on="$._source.resourceTitleObject.langfre"
   scroll-height="80vh"></gc-search-results-table-component>
 </div>
-
-
+```
+```html
 <div style="margin: 10px">
 <script src="https://metawal.wallonie.be/geonetwork/catalog/lib/wc5/main.js" type="module"></script>
 <link rel="stylesheet" href="https://metawal.wallonie.be/geonetwork/catalog/lib/wc5/styles.css" media="all" onload="this.media='all'">
