@@ -530,3 +530,41 @@ Présente une liste des données HVD, leur statut de publication et les liens d'
 ```
 
 <br>  
+### 9.Listing des données GOT pour intégration dans le site GOT
+https://metawal.wallonie.be/geonetwork/srv/api/pages/fre/demoGOT/content
+
+Webcomposant créé en vue de présenter une liste des données GOT sur le site GOT en attendant la mise en place d'un catalogue pour le projet.
+Il y a deux webcomposants : 1 en fre et 1 en dut. Chacun renvoie vers le portail GOT dans la langue correspondante
+
+```html
+<div style="margin: 10px">
+<script src="https://metawal.wallonie.be/geonetwork/catalog/lib/wc5/main.js" type="module"></script>
+<link rel="stylesheet" href="https://metawal.wallonie.be/geonetwork/catalog/lib/wc5/styles.css" media="all" onload="this.media='all'">
+<gc-search-results-table-component
+  api-url="https://metawal.wallonie.be/geonetwork/got/api"
+  size="15"
+  export="true"
+  list-of-label="Aperçu,Titre,Thème GOT,Statut,Gestionnaire"
+  list-of-field="$._source.overview[*],$._source.resourceTitleObject.langfre,$._source['th_GOTThemes'][*],$._source.cl_status[0].langfre,$._source.custodianOrgForResourceObject.default"
+  list-of-filter="th_GOTThemes.langfre"
+  landing-page="https://metawal.wallonie.be/geonetwork/got/fre/catalog.search#/metadata/${uuid}"
+  landing-page-link-on="$._source.resourceTitleObject.langfre"
+  scroll-height="80vh"></gc-search-results-table-component>
+</div>
+
+
+<div style="margin: 10px">
+<script src="https://metawal.wallonie.be/geonetwork/catalog/lib/wc5/main.js" type="module"></script>
+<link rel="stylesheet" href="https://metawal.wallonie.be/geonetwork/catalog/lib/wc5/styles.css" media="all" onload="this.media='all'">
+<gc-search-results-table-component
+	api-url="https://metawal.wallonie.be/geonetwork/got/api"
+	size="15"
+	export="true"
+	list-of-label="Overzicht,Titel,GOT Thema,Status,Beheerder"
+	list-of-field="$._source.overview[*],$._source.resourceTitleObject.langdut,$._source.allKeywords.th_GOTThemes.keywords[*].langdut,$._source.cl_status[0].langdut,$._source.custodianOrgForResourceObject.default"
+	list-of-filter="th_GOTThemes.langdut"
+	landing-page="https://metawal.wallonie.be/geonetwork/got/dut/catalog.search#/metadata/${uuid}"
+	landing-page-link-on="$._source.resourceTitleObject.langdut"
+	scroll-height="80vh"></gc-search-results-table-component>
+</div>
+```
