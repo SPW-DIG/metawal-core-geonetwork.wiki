@@ -528,9 +528,11 @@ Présente une liste des données HVD, leur statut de publication et les liens d'
           scroll-height="80vh"></gc-search-results-table-component>
 </div>
 ```
+<br>
 
-<br>  
+
 ### 9. Listing des données GOT pour intégration dans le site GOT
+
 https://metawal.wallonie.be/geonetwork/srv/api/pages/fre/demoGOT/content
 
 Webcomposant créé en vue de présenter une liste des données GOT sur le site GOT en attendant la mise en place d'un catalogue pour le projet.
