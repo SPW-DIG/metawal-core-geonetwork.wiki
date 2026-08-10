@@ -570,3 +570,212 @@ Il y a deux webcomposants : 1 en fre et 1 en dut. Chacun renvoie vers le portail
 	scroll-height="80vh"></gc-search-results-table-component>
 </div>
 ```
+
+### 10. Portail Data SPW
+https://metawal.wallonie.be/geonetwork/srv/api/pages/fre/dataspw/content
+
+Présente une liste des données SPW (internes et publiques)
+
+Version page complète (codée en partie par IA)
+
+```html
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>Démonstration Webcomponent Metawal - Data Wallonie</title>
+
+    <!-- Scripts/CSS du webcomponent Metawal -->
+    <!-- Adapter les URLs en fonction de votre environnement -->
+    <!--
+    <script type="module" src="https://metawal.wallonie.be/webcomponents/metawal.esm.js"></script>
+    <link rel="stylesheet" href="https://metawal.wallonie.be/webcomponents/metawal.css">
+    -->
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            background: #f5f7fa;
+            color: #333;
+        }
+
+        
+
+header {
+    background: #005a9c;
+    color: white;
+    padding: 1.5rem 2rem;
+    position: relative;
+    min-height: 90px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.header-logo {
+    position: absolute;
+    left: 2rem;
+}
+
+.header-logo img {
+    height: 60px;
+    width: auto;
+}
+
+.header-content {
+    text-align: center;
+}
+
+.header-content h1 {
+    margin: 0;
+    font-size: 1.8rem;
+}
+
+.header-content p {
+    margin-top: 0.5rem;
+    opacity: 0.9;
+}
+
+
+        header h1 {
+            margin: 0;
+            font-size: 1.8rem;
+        }
+
+        header p {
+            margin-top: 0.5rem;
+            opacity: 0.9;
+        }
+
+        main {
+            max-width: 1200px;
+            margin: 2rem auto;
+            padding: 0 2rem;
+        }
+
+        .demo-container {
+            background: white;
+            border-radius: 6px;
+            padding: 2rem;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+        }
+
+        .demo-title {
+            margin-top: 0;
+            color: #005a9c;
+        }
+
+        .component-zone {
+            margin-top: 1.5rem;
+            border: 2px dashed #c7d4e2;
+            padding: 1.5rem;
+            min-height: 300px;
+            background: #fafbfd;
+        }
+    </style>
+</head>
+
+<body>
+
+
+<header>
+
+    <div class="header-logo">
+        
+<img src="https://metawal.wallonie.be/geonetwork/images/harvesting/spw_fr_bn.png"
+     alt="Logo SPW">
+
+    </div>
+
+    <div class="header-content">
+        <h1>Catalogue du portail Data SPW</h1>
+        <p>Exemple d'intégration d'un webcomponent Metawal dans une page de projet</p>
+    </div>
+
+</header>
+
+
+<main>
+    <div class="demo-container">
+
+        <h2 class="demo-title">Catalogue de données SPW</h2>
+
+        <p>
+            Cette page démontre l'intégration d'un composant Metawal
+            directement dans une page web du projet.
+        </p>
+
+        <div class="component-zone">
+
+            <!-- ===================================================== -->
+            <!-- COLLER ICI LE CODE DU WEBCOMPONENT METAWAL            -->
+            <!-- ===================================================== -->
+
+            <!-- Exemple fictif -->
+            <!--
+            <mw-search
+                api-url="https://..."
+                theme="light">
+            </mw-search>
+            -->
+            <style>
+    @font-face {
+        font-family: "Font Awesome 6 Free";
+        font-style: normal;
+        font-weight: 900;
+        font-display: block;
+        src: url("/geonetwork/catalog/lib/style/font-awesome/webfonts/fa-solid-900.woff2") format("woff2"),url("/geonetwork/catalog/lib/style/font-awesome/webfonts/fa-solid-900.ttf") format("truetype")
+    }
+</style>
+            
+            <script src="https://metawal.wallonie.be/geonetwork/catalog/lib/wc5/main.js" type="module"></script>
+<link rel="stylesheet" href="https://metawal.wallonie.be/geonetwork/catalog/lib/wc5/styles.css" media="all" onload="this.media='all'">
+<gc-search-results-table-component
+          api-url="https://metawal.wallonie.be/geonetwork/dataspw/api"
+          size="15"
+		  export="true"
+          list-of-label="Aperçu,Titre,Gestionnaire,Accès,Voir sur le GP,Télécharger"
+          list-of-field="$._source.overview[*],$._source.resourceTitleObject.langfre,$._source.custodianOrgForResource_tree[1],$._source.MD_LegalConstraintsaccessConstraints,$._source.link[?(@.applicationProfile == 'WalOnMap')],$._source.link[?(@.function == 'download')]"
+          list-of-filter="th_Themes_geoportail_wallon_hierarchy.default,resourceType"
+		  list-of-filter-placeholder="Thématique,Type de ressource"
+		  selection-mode="selectionMode"
+          landing-page="https://metawal.wallonie.be/geonetwork/srv/fre/catalog.search#/metadata/${uuid}"
+          landing-page-link-on="$._source.resourceTitleObject.langfre"
+          scroll-height="80vh"></gc-search-results-table-component>
+
+        </div>
+
+    </div>
+</main>
+
+</body>
+</html>
+```
+<br>
+
+Version webcomposant uniquement
+
+```html
+<div style="margin: 10px">
+    
+<script src="https://metawal.wallonie.be/geonetwork/catalog/lib/wc5/main.js" type="module"></script>
+<link rel="stylesheet" href="https://metawal.wallonie.be/geonetwork/catalog/lib/wc5/styles.css" media="all" onload="this.media='all'">
+<gc-search-results-table-component
+          api-url="https://metawal.wallonie.be/geonetwork/dataspw/api"
+          size="15"
+		  export="true"
+          list-of-label="Aperçu,Titre,Gestionnaire,Accès,Voir sur le GP,Télécharger"
+          list-of-field="$._source.overview[*],$._source.resourceTitleObject.langfre,$._source.custodianOrgForResource_tree[1],$._source.MD_LegalConstraintsaccessConstraints,$._source.link[?(@.applicationProfile == 'WalOnMap')],$._source.link[?(@.function == 'download')]"
+          list-of-filter="th_Themes_geoportail_wallon_hierarchy.default,resourceType"
+		  list-of-filter-placeholder="Thématique,Type de ressource"
+		  selection-mode="selectionMode"
+          landing-page="https://metawal.wallonie.be/geonetwork/srv/fre/catalog.search#/metadata/${uuid}"
+          landing-page-link-on="$._source.resourceTitleObject.langfre"
+          scroll-height="80vh"></gc-search-results-table-component>
+</div>
+```
+<br>
+
