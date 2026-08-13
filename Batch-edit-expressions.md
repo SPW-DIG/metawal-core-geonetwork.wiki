@@ -1,0 +1,3 @@
+Supprimer tous les fichiers de téléchargement créés à partir de l'atom
+
+`{"field":"Distribution/Supprimer les fichiers de téléchargement direct","insertMode":"gn_delete","xpath":"/mdb:MD_Metadata/mdb:distributionInfo/*/mrd:transferOptions/*/mrd:onLine[*/cit:linkage/gco:CharacterString[starts-with(.,'https://geoservices.wallonie.be/geotraitement/spwdatadownload/results/')and(contains(.,'.csv')orcontains(.,'.zip'))]]","value":"","isXpath":true,"condition":""}`
